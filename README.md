@@ -51,9 +51,11 @@ kaynaklardan gelir. İlk aramada modeller indiği için (~3,5 GB) bekleme uzundu
 | Pozisyon (gevşek) | **0,89** | — | 0,85 | 0,76 | 0,86 | **0,89** |
 | Maaş | **0,71** | **0,71** | — | **0,71** | 0,50 | **0,71** |
 | **Makro F1** | 0,81 | 0,24 | 0,35 | 0,58 | 0,53 | **0,82** |
+| **Mikro F1** | 0,70 | 0,16 | 0,58 | 0,58 | 0,62 | **0,73** |
 
-İnce ayarlı modeller, iki öğrencinin etiketlediği 51 ilanla eğitildi. Pozisyonda taban modellere göre belirgin yükseldiler; az örneği olan
-deneyim ve maaşta geride kaldıkları için makro F1'leri kural ve hibritten düşüktür.
+İnce ayarlı modeller, iki öğrencinin etiketlediği 51 ilanla eğitildi. Bütün etiketleri birlikte sayan mikro F1'de ikisi de taban modelini
+geçti; pozisyonda belirgin yükseldiler. Az örneği olan deneyim ve maaşta geriledikleri için, alanlara eşit ağırlık veren makro F1'de
+GLiNER taban modelinin altında kaldı.
 
 Test kümesi küçüktür; makro F1 yalnız 1 örneği olan "tercih edilen deneyim" alanını da içerir. Güven aralıkları, İngilizce sonuçlar
 ve bütün tablolar: [results/tablolar](results/tablolar). Test etiketlerinin 11'i öğrenci, 39'u yapay zekâ asistanı tarafından konmuştur.
