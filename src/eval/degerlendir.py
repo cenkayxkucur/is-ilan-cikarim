@@ -111,6 +111,9 @@ def yukle_altin(kume: str) -> dict:
     """Altın etiketler; beceriler ham metinden ORTAK normalizasyonla yeniden üretilir (tutarlılık)."""
     from src.normalize.normal import beceri_kumesi, beceri_sadelestir
     yol = KOK / "data" / "gold" / f"{kume}.jsonl"
+    if not yol.exists():
+        raise FileNotFoundError(f"{yol.relative_to(KOK)} yok: etiketler depoda paylaşılmaz, önce kendi ilanlarınızı "
+                                "etiketleyin (docs/KURULUM.md, 4. bölüm)")
     altin = {d["id"]: d for d in map(json.loads, yol.read_text(encoding="utf-8").rstrip("\n").split("\n")) if d}
     dil = "en" if kume.startswith("en") else "tr"
     for d in altin.values():

@@ -1,8 +1,8 @@
 """Tüm sonuçları tek komutla yeniden üretir.
 
     uv run python -m src.hepsi
-Adımlar: çıkarım (5 yöntem) -> SQLite -> değerlendirme (dev, test*) -> şablon deneyi (dev, test*)
-(* test altın etiketleri data/gold/test.jsonl'de varsa)
+Adımlar: çıkarım (5 yöntem) -> SQLite -> değerlendirme (dev*, test*) -> şablon deneyi (dev*, test*)
+(* altın etiketi data/gold/<küme>.jsonl'de olan kümeler; etiketler depoda paylaşılmaz)
 """
 import subprocess
 import sys
@@ -18,12 +18,13 @@ def calistir(*arg):
 if __name__ == "__main__":
     calistir("src.pipeline")
     calistir("src.db.veritabani")
-    kumeler = ["dev"] + (["test"] if (KOK / "data/gold/test.jsonl").exists() else [])
+    kumeler = [k for k in ("dev", "test") if (KOK / f"data/gold/{k}.jsonl").exists()]
     for k in kumeler:
         calistir("src.eval.degerlendir", "--kume", k)
         calistir("src.eval.sablon_deneyi", "--kume", k)
     if (KOK / "data/gold/en_test.jsonl").exists():   # İngilizce genişleme (şablon deneyi Türkçeye özgü)
         calistir("src.eval.degerlendir", "--kume", "en_test")
-    calistir("src.rapor")
-    if "test" not in kumeler:
-        print("\n[!] data/gold/test.jsonl yok: test değerlendirmesi atlandı (app/etiketle.py ile etiketleyin).")
+    if "test" in kumeler:
+        calistir("src.rapor")
+    for k in {"dev", "test"} - set(kumeler):
+        print(f"\n[!] data/gold/{k}.jsonl yok: bu kümenin değerlendirmesi atlandı (docs/KURULUM.md, 4. bölüm).")

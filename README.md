@@ -60,6 +60,9 @@ GLiNER taban modelinin altında kaldı.
 Test kümesi küçüktür; makro F1 yalnız 1 örneği olan "tercih edilen deneyim" alanını da içerir. Güven aralıkları, İngilizce sonuçlar
 ve bütün tablolar: [results/tablolar](results/tablolar). Test etiketlerinin 11'i öğrenci, 39'u yapay zekâ asistanı tarafından konmuştur.
 
+**Etiketler depoda yoktur.** P/R/F1 ölçmek ve ince ayar yapmak için kendi topladığınız ilanları iki etiketleme sayfasında sizin
+etiketlemeniz gerekir: [docs/KURULUM.md, 4. bölüm](docs/KURULUM.md#4-kendi-derleminizi-oluşturmak).
+
 ## Klasörler
 
 ```
@@ -73,15 +76,15 @@ src/rag          Agentic RAG
 src/eval         P/R/F1, bootstrap güven aralığı, şablon deneyi
 src/db           SQLite şeması ve arama
 data/dict        şehir, beceri ve meslek sözlükleri (YAML)
-data/gold        altın etiketler ve sorgu test setleri      data/egitim   ince ayar etiketleri
+data/gold        sorgu test setleri; kendi altın etiketleriniz   data/egitim   kendi ince ayar etiketleriniz (depoda yok)
 data/canli       canlı kaynak ayarları                      results/      tablolar ve grafikler
 scripts/         kurulum, deneyler, testler                 docs/         kurulum, arayüz ve etiketleme kılavuzları
 ```
 
 ## Veri ve kullanım koşulları
 
-**İlan metinleri bu depoda yoktur.** Kaynakların koşulları yeniden dağıtıma izin vermediği için yalnız etiketler, sözlükler ve toplama
-kodu paylaşılır. İlanlar sitelerin izin verdiği resmi API, RSS ve kariyer panosu uçlarından alınır; LinkedIn, Indeed, Upwork, Fiverr ve
+**İlan metinleri bu depoda yoktur.** Kaynakların koşulları yeniden dağıtıma izin vermediği için yalnız sözlükler, sorgu test setleri ve
+toplama kodu paylaşılır. İlanlar sitelerin izin verdiği resmi API, RSS ve kariyer panosu uçlarından alınır; LinkedIn, Indeed, Upwork, Fiverr ve
 kariyer.net kullanılmaz. Toplanan metinlerde e-posta, telefon ve web adresleri maskelenir. Kaynakların şartları
 [data/canli/kaynaklar.yaml](data/canli/kaynaklar.yaml) dosyasındadır; kullanmadan önce okuyun. Proje akademik ve ticari olmayan amaçlıdır.
 

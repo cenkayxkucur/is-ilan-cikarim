@@ -61,6 +61,8 @@ def main():
     ilanlar = jsonl("data/interim/ilanlar.jsonl")
     ham = {f"isbul_{d['slug'].rsplit('-', 1)[-1]}": d for d in jsonl("data/raw/isbul_detaylar.jsonl")}
     hibrit = {d["id"]: d["bulgular"] for d in jsonl("results/cikarimlar/hibrit.jsonl")}
+    if not (KOK / "data/gold/dev.jsonl").exists():
+        sys.exit("data/gold/dev.jsonl yok: önce geliştirme kümesini etiketleyin (docs/KURULUM.md, 4. bölüm)")
     dev = {d["id"] for d in jsonl("data/gold/dev.jsonl")}
     olcum = [i for i in ilanlar if i["kume"] == "test" or i["id"] in dev]
     havuz, atilan = [], []

@@ -78,11 +78,19 @@ Genel uygulama açıldığında günlük denetim gerekiyorsa arka planda kendili
 | 4. Beş yöntemle çıkarım | `uv run python -m src.pipeline` |
 | 5. Veritabanını kurma | `uv run python -m src.db.veritabani` |
 
-> **Raporumuzdaki skorlar birebir yeniden üretilemez.** İlanlar yayından kalktıkça toplanan derlem değişir ve `data/gold` içindeki
-> etiketler bizim ilanlarımıza aittir. Ölçtüğümüz sonuçlar `results/tablolar` altındadır. Kendi derleminizde P/R/F1 ölçmek için
-> ilanlarınızı etiketleyip `uv run python -m src.eval.degerlendir --kume test` çalıştırın.
+**Etiketleme ve ölçüm.** Etiketler depoda yoktur; kendi ilanlarınızı [etiketleme kılavuzuna](etiketleme_kilavuzu.md) göre siz
+etiketlersiniz:
 
-**İnce ayar (GLiNER / BERTurk):**
+| Adım | Komut |
+|---|---|
+| Geliştirme kümesi (25 ilan): model ayarı için | `uv run streamlit run app/etiketle.py --server.port 8503 -- dev` |
+| Test kümesi (50 ilan): yalnız ölçüm için | `uv run streamlit run app/etiketle.py --server.port 8503` |
+| P/R/F1 | `uv run python -m src.eval.degerlendir --kume test` (ya da `--kume dev`) |
+
+> **Raporumuzdaki skorlar birebir yeniden üretilemez.** İlanlar yayından kalktıkça toplanan derlem değişir ve etiketler paylaşılmaz.
+> Ölçtüğümüz sonuçlar `results/tablolar` altındadır; kendi ölçümünüz bu dosyaların üzerine yazar.
+
+**İnce ayar (GLiNER / BERTurk):** önce geliştirme kümesini etiketleyin; tur ve eşik onunla seçilir.
 
 | Adım | Komut |
 |---|---|

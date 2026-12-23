@@ -21,7 +21,7 @@ from src.common.metin import sozluk
 import src.common.ortam  # noqa: E402, F401  (.env: HF_HOME, API anahtarları)
 
 GOMME_MODELI = "intfloat/multilingual-e5-small"
-ESIK = float(os.environ.get("MESLEK_ESIK", 0.87))   # geliştirme kümesinde seçildi (scripts/meslek_degerlendir.py)
+ESIK = float(os.environ.get("MESLEK_ESIK", 0.87))   # geliştirme kümesinde seçildi (results/tablolar/meslek_deneyi.md)
 
 _KATLA = str.maketrans("şŞıİöÖüÜçÇğĞâÂîÎûÛ", "ssiioouuccggaaiiuu")
 

@@ -1,8 +1,9 @@
-"""Altın etiket aracı (test kümesi). Çalıştırma:
-    uv run streamlit run app/etiketle.py
+"""Altın etiket aracı. Çalıştırma:
+    uv run streamlit run app/etiketle.py            # test kümesi
+    uv run streamlit run app/etiketle.py -- dev     # geliştirme kümesi (geliştirme havuzundan 25 ilan)
 
 Sistem çıktısı ve sitenin yapılandırılmış alanları bilerek GÖSTERİLMEZ (bağımsız etiket).
-Kayıt: data/gold/test.jsonl  (her kaydetmede tüm dosya yeniden yazılır)
+Kayıt: data/gold/<küme>.jsonl  (her kaydetmede tüm dosya yeniden yazılır)
 """
 from __future__ import annotations
 
@@ -18,8 +19,9 @@ from src.common.metin import sozluk  # noqa: E402
 from src.normalize.normal import beceri_kumesi  # noqa: E402
 
 ILANLAR = KOK / "data" / "interim" / "ilanlar.jsonl"
-ALTIN = KOK / "data" / "gold" / "test.jsonl"
-KUME = "test"
+KUME = "dev" if "dev" in sys.argv[1:] else "test"
+ALTIN = KOK / "data" / "gold" / f"{KUME}.jsonl"
+DEV_SAYISI = 25
 
 st.set_page_config(page_title="Etiketleme", layout="wide")
 
@@ -28,13 +30,19 @@ def _etiketleme():
     """Tek sayfalık menü: app/pages altındaki genel uygulama sayfaları (sistem çıktıları) burada görünmesin."""
 
 
-st.navigation([st.Page(_etiketleme, title="Test etiketleme")], position="hidden")
+st.navigation([st.Page(_etiketleme, title="Geliştirme etiketleme" if KUME == "dev" else "Test etiketleme")], position="hidden")
 
 
 @st.cache_data
-def ilanlari_yukle():
-    return [json.loads(x) for x in ILANLAR.read_text(encoding="utf-8").rstrip("\n").split("\n")
-            if x.strip() and json.loads(x)["kume"] == KUME]
+def ilanlari_yukle(kume: str, etiketli: frozenset):
+    """dev: etiketlenmiş ilanlar + havuzun başından DEV_SAYISI'na tamamlanan ilanlar (etiketledikçe küme değişmez)."""
+    hepsi = [d for d in map(json.loads, filter(str.strip, ILANLAR.read_text(encoding="utf-8").split("\n")))
+             if d["kume"] == ("gelistirme" if kume == "dev" else kume)]
+    if kume != "dev":
+        return hepsi
+    kalan = [d["id"] for d in hepsi if d["id"] not in etiketli]
+    secilen = etiketli | set(kalan[:max(0, DEV_SAYISI - len(etiketli))])
+    return [d for d in hepsi if d["id"] in secilen]
 
 
 def altin_yukle() -> dict:
@@ -64,8 +72,8 @@ def sayi(s: str):
 if not ILANLAR.exists():
     st.info("Test ilanlarının metni depoda yoktur (kaynakların kullanım koşulları). Önce ilan toplayın: docs/KURULUM.md, 4. bölüm.")
     st.stop()
-ilanlar = ilanlari_yukle()
 altin = altin_yukle()
+ilanlar = ilanlari_yukle(KUME, frozenset(altin))
 iller = ["UZAKTAN"] + sorted(sozluk("iller")["iller"])
 
 if "i" not in st.session_state:
@@ -79,8 +87,8 @@ with st.sidebar:
                          format_func=lambda k: f"{k + 1:02d}. {'✅' if ilanlar[k]['id'] in altin else '⬜'} "
                                                f"{ilanlar[k]['baslik'][:35]}")
     st.session_state.i = secim
-    duzenle = st.toggle("Düzenlemeye izin ver", False, help="Test etiketleri donduruldu ve P/R/F1 bunlarla ölçüldü. "
-                                                            "Kapalıyken Kaydet çalışmaz.")
+    duzenle = st.toggle("Düzenlemeye izin ver", len(altin) < len(ilanlar),
+                        help="Bütün ilanlar etiketlenince kendiliğinden kapanır; kapalıyken Kaydet çalışmaz.")
     st.markdown("---")
     st.markdown((KOK / "docs" / "etiketleme_kilavuzu.md").read_text(encoding="utf-8"))
 
@@ -123,7 +131,7 @@ with sag:
         kaydet = st.form_submit_button("💾 Kaydet ve sonraki", type="primary", use_container_width=True,
                                        disabled=not duzenle)
         if not duzenle:
-            st.caption("🔒 Yalnız gösterim: test etiketleri donduruldu.")
+            st.caption("🔒 Yalnız gösterim: etiketler donduruldu.")
 
     if beceri_ham.strip():
         st.caption("Beceriler şöyle normalize edilecek: " + ", ".join(

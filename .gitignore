@@ -21,6 +21,14 @@ results/cikarimlar_canli/
 # Eğitilmiş modeller (GitHub dosya sınırını aşar); scripts/ince_ayar.py ile üretilir
 modeller/
 
+# Etiketler ve onları üreten betikler depoda yoktur; projeyi kuran kişi kendi ilanlarını etiketler (docs/KURULUM.md, 4. bölüm)
+data/gold/*.jsonl
+data/egitim/etiketler_*.json
+scripts/test_altin_tamamla.py
+scripts/en_altin_olustur.py
+scripts/dev_altin_olustur.py
+scripts/meslek_degerlendir.py
+
 # Yerel / kişisel: teslim belgeleri (öğrenci numaraları, YZ diyalog kaydı), çalışma notları, etiket yedekleri
 docs/teslim/
 docs/rapor/rapor.md
