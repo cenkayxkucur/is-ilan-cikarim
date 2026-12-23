@@ -1,0 +1,114 @@
+[
+ {
+  "q": "izmir ya da manisa'da forklift ehliyeti olan depo sorumlusu",
+  "yorum": [
+   "yer: İzmir VEYA Manisa",
+   "pozisyon: depo sorumlusu",
+   "beceri: Forklift"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "HTML, CSS, JavaScript, TypeScript, React ve Next.js bilen web developer ilanları",
+  "yorum": [
+   "pozisyon: web developer",
+   "beceri: HTML VE CSS VE JavaScript VE TypeScript VE React VE Next.js"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Photoshop & Illustrator & Figma bilen tasarımcı; uzaktan veya Ankara",
+  "yorum": [
+   "yer: Ankara VEYA uzaktan",
+   "pozisyon: tasarımcı",
+   "beceri: Photoshop VE Illustrator VE Figma"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "en az 1 yıl deneyimli, MS Office bilen, İstanbul Anadolu yakasında sekreter",
+  "yorum": [
+   "yer: İstanbul",
+   "pozisyon: sekreter",
+   "beceri: MS Office",
+   "deneyim: en az 1 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Ankara hariç her yerde, SAP veya Logo bilen muhasebe müdürü, maaşı 80 bin TL üzeri",
+  "yorum": [
+   "hariç yer: Ankara",
+   "pozisyon: muhasebe müdürü",
+   "beceri: (SAP VEYA Logo)",
+   "maaş ≥ 80.000 TRY"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "deneyimsiz çalışabileceğim kasiyer, garson ya da barista işleri",
+  "yorum": [
+   "pozisyon: kasiyer VEYA garson VEYA barista",
+   "deneyim: deneyim istemeyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Go or Rust backend engineer, remote, 5+ years, salary over $150,000",
+  "yorum": [
+   "yer: uzaktan",
+   "pozisyon: backend engineer",
+   "beceri: (Go VEYA Rust)",
+   "deneyim: en az 5 yıl",
+   "maaş ≥ 150.000 USD"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "nurse or caregiver jobs in Dublin, no experience required",
+  "yorum": [
+   "yer: Dublin",
+   "pozisyon: nurse VEYA caregiver",
+   "deneyim: deneyim istemeyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "business development or account executive roles in Paris and Madrid, French and Spanish required",
+  "yorum": [
+   "yer: Paris VEYA Madrid",
+   "pozisyon: business development VEYA account executive",
+   "beceri: Fransızca VE İspanyolca"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "security analyst jobs excluding London, with SIEM or Splunk, 2 to 5 years",
+  "yorum": [
+   "hariç yer: London",
+   "pozisyon: security analyst",
+   "deneyim: 2–5 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Kotlin veya Swift ile mobil geliştirici, en fazla 3 yıl deneyim, İstanbul",
+  "yorum": [
+   "yer: İstanbul",
+   "pozisyon: mobil geliştirici",
+   "beceri: (Kotlin VEYA Swift)",
+   "deneyim: en fazla 3 yıl isteyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "AWS, Azure veya GCP ile Terraform bilen DevOps mühendisi, Berlin ya da uzaktan, 4 yıl ve üzeri",
+  "yorum": [
+   "yer: Berlin VEYA uzaktan",
+   "pozisyon: devops mühendisi",
+   "beceri: (AWS VEYA Azure VEYA GCP) VE Terraform",
+   "deneyim: en az 4 yıl"
+  ],
+  "hatalar": []
+ }
+]

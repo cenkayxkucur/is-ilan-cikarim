@@ -1,0 +1,1276 @@
+{
+ "isbul_101019": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 51,
+    "tur": "pozisyon",
+    "ham": "Bakım Kimyasalı Satışında Tecrübeli Tüccar Plasiyer",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 90,
+    "son": 128,
+    "tur": "tecrube",
+    "ham": "Bakım Kimyasalları Satışında Tecrübeli",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 3.1,
+  "zaman": "2026-12-23T17:06:15"
+ },
+ "isbul_101943": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 23,
+    "son": 28,
+    "tur": "sart",
+    "ham": "Bayan",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 29,
+    "son": 47,
+    "tur": "pozisyon",
+    "ham": "Pazarlama Personel",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 86,
+    "son": 96,
+    "tur": "sehir",
+    "ham": "Başakşehir",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 212,
+    "son": 217,
+    "tur": "deneyim_istenen",
+    "ham": "2 yıl",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 218,
+    "son": 236,
+    "tur": "beceri",
+    "ham": "pazarlama ve satış",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 486,
+    "son": 496,
+    "tur": "sehir",
+    "ham": "Başakşehir",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 127.5,
+  "zaman": "2026-12-23T17:08:23"
+ },
+ "isbul_101057": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 11,
+    "tur": "sart",
+    "ham": "Çince Bilen",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 12,
+    "son": 52,
+    "tur": "pozisyon",
+    "ham": "Türkiye Sosyal Medya Operasyon Görevlisi",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 86,
+    "son": 89,
+    "tur": "sehir",
+    "ham": "Çin",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 114,
+    "son": 117,
+    "tur": "sehir",
+    "ham": "Çin",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 183,
+    "son": 189,
+    "tur": "beceri",
+    "ham": "TikTok",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 191,
+    "son": 200,
+    "tur": "beceri",
+    "ham": "Instagram",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 339,
+    "son": 351,
+    "tur": "beceri",
+    "ham": "veri analizi",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 596,
+    "son": 602,
+    "tur": "beceri",
+    "ham": "kaynak",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 948,
+    "son": 957,
+    "tur": "beceri",
+    "ham": "Instagram",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 959,
+    "son": 965,
+    "tur": "beceri",
+    "ham": "TikTok",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1058,
+    "son": 1079,
+    "tur": "beceri",
+    "ham": "sosyal medya yönetimi",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1167,
+    "son": 1173,
+    "tur": "beceri",
+    "ham": "Türkçe",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1183,
+    "son": 1188,
+    "tur": "beceri",
+    "ham": "Çince",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1633,
+    "son": 1668,
+    "tur": "tecrube",
+    "ham": "oyun / eğlence sektöründe deneyimli",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 169.2,
+  "zaman": "2026-12-23T17:11:12"
+ },
+ "isbul_101027": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 40,
+    "tur": "pozisyon",
+    "ham": "Kurumsal Teknoloji ve Çözüm Satış Ortağı",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 751,
+    "son": 814,
+    "tur": "maas",
+    "ham": "Kazanç komisyon esaslıdır ve yaptığınız satışa göre belirlenir.",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 1372,
+    "son": 1404,
+    "tur": "tecrube",
+    "ham": "Sektör deneyimi tercih sebebidir",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 259.0,
+  "zaman": "2026-12-23T17:15:31"
+ },
+ "isbul_102217": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 8,
+    "tur": "pozisyon",
+    "ham": "Sekreter",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 72,
+    "son": 80,
+    "tur": "sehir",
+    "ham": "BATIKENT",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 81,
+    "son": 88,
+    "tur": "sehir",
+    "ham": "ERYAMAN",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 94,
+    "son": 110,
+    "tur": "sart",
+    "ham": "ulaşım sıkıntısı",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 256,
+    "son": 264,
+    "tur": "beceri",
+    "ham": "Muhasebe",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 289,
+    "son": 296,
+    "tur": "beceri",
+    "ham": "PARAŞÜT",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 300,
+    "son": 315,
+    "tur": "sart",
+    "ham": "20-45 yaş arası",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 324,
+    "son": 335,
+    "tur": "egitim",
+    "ham": "lise mezunu",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 367,
+    "son": 377,
+    "tur": "beceri",
+    "ham": "Word-Excel",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 535,
+    "son": 540,
+    "tur": "sart",
+    "ham": "Bayan",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 541,
+    "son": 549,
+    "tur": "pozisyon",
+    "ham": "Sekreter",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 81.1,
+  "zaman": "2026-12-23T17:16:52"
+ },
+ "isbul_100909": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 6,
+    "tur": "pozisyon",
+    "ham": "Garson",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 8,
+    "son": 36,
+    "tur": "tecrube",
+    "ham": "Garsonluk alanında deneyimli",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 26.5,
+  "zaman": "2026-12-23T17:17:18"
+ },
+ "isbul_102562": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 40,
+    "tur": "pozisyon",
+    "ham": "İçerik Üretici Sosyal Medya Uzmanı Model",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 51,
+    "son": 67,
+    "tur": "pozisyon",
+    "ham": "İÇERİK ÜRETİCİSİ",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 291,
+    "son": 297,
+    "tur": "beceri",
+    "ham": "TikTok",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 301,
+    "son": 313,
+    "tur": "beceri",
+    "ham": "sosyal medya",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 314,
+    "son": 335,
+    "tur": "beceri",
+    "ham": "içerikleri üretebilen",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 337,
+    "son": 349,
+    "tur": "beceri",
+    "ham": "Video çekimi",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 353,
+    "son": 369,
+    "tur": "beceri",
+    "ham": "profesyonel edit",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 511,
+    "son": 549,
+    "tur": "tecrube",
+    "ham": "Tercihen kozmetik sektöründe deneyimli",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 577,
+    "son": 608,
+    "tur": "maas",
+    "ham": "Performansa dayalı prim sistemi",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 108.0,
+  "zaman": "2026-12-23T17:19:06"
+ },
+ "isbul_100896": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 19,
+    "tur": "pozisyon",
+    "ham": "Ön Muhasebe Elemanı",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 99,
+    "son": 105,
+    "tur": "egitim",
+    "ham": "Lisans",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 107,
+    "son": 125,
+    "tur": "egitim",
+    "ham": "2 yıllık ön lisans",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 126,
+    "son": 134,
+    "tur": "bolum",
+    "ham": "muhasebe",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 162,
+    "son": 175,
+    "tur": "egitim",
+    "ham": "lisesi mezunu",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 178,
+    "son": 189,
+    "tur": "beceri",
+    "ham": "Ön Muhasebe",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 223,
+    "son": 224,
+    "tur": "deneyim_istenen",
+    "ham": "2",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 230,
+    "son": 235,
+    "tur": "deneyim_istenen",
+    "ham": "3 YIL",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 255,
+    "son": 262,
+    "tur": "beceri",
+    "ham": "GMS.NET",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 264,
+    "son": 269,
+    "tur": "beceri",
+    "ham": "MİKRO",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 271,
+    "son": 286,
+    "tur": "beceri",
+    "ham": "GOPLUS UYUMSOFT",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 290,
+    "son": 310,
+    "tur": "beceri",
+    "ham": "Office programlarına",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 41.4,
+  "zaman": "2026-12-23T17:19:48"
+ },
+ "isbul_102200": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 36,
+    "tur": "pozisyon",
+    "ham": "Ulusal Çevre Projesi Saha Temsilcisi",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 1051,
+    "son": 1098,
+    "tur": "maas",
+    "ham": "her geçerli işletme kaydı için 250 TL net ödeme",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 1321,
+    "son": 1374,
+    "tur": "maas",
+    "ham": "Sabit maaş veya garanti günlük gelir bulunmamaktadır.",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 179.7,
+  "zaman": "2026-12-23T17:22:48"
+ },
+ "isbul_101047": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 27,
+    "tur": "pozisyon",
+    "ham": "Yönetici Asistanı -Sekreter",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 29,
+    "son": 36,
+    "tur": "sehir",
+    "ham": "Kızılay",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 189,
+    "son": 226,
+    "tur": "tecrube",
+    "ham": "tecrübe aranmıyor yetiştirilmek üzere",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 23.9,
+  "zaman": "2026-12-23T17:23:12"
+ },
+ "isbul_100818": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 42,
+    "tur": "pozisyon",
+    "ham": "Karşılama ve Danışma Görevlisi Alınacaktır",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 426,
+    "son": 441,
+    "tur": "egitim",
+    "ham": "ortaokul mezunu",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 444,
+    "son": 453,
+    "tur": "beceri",
+    "ham": "MS Office",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 455,
+    "son": 459,
+    "tur": "beceri",
+    "ham": "Word",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 461,
+    "son": 466,
+    "tur": "beceri",
+    "ham": "Excel",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 468,
+    "son": 475,
+    "tur": "beceri",
+    "ham": "Outlook",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 27.5,
+  "zaman": "2026-12-23T17:23:39"
+ },
+ "isbul_100659": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 10,
+    "son": 14,
+    "tur": "pozisyon",
+    "ham": "Aşçı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 53,
+    "son": 57,
+    "tur": "pozisyon",
+    "ham": "aşcı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 140,
+    "son": 144,
+    "tur": "pozisyon",
+    "ham": "Aşçı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 526,
+    "son": 567,
+    "tur": "tecrube",
+    "ham": "Toplu yemek hazırlama konusunda deneyimli",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 27.7,
+  "zaman": "2026-12-23T17:24:07"
+ },
+ "isbul_102370": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 13,
+    "tur": "pozisyon",
+    "ham": "CTP Operatörü",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 15,
+    "son": 33,
+    "tur": "beceri",
+    "ham": "Ofset baskı kalıbı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 77,
+    "son": 90,
+    "tur": "beceri",
+    "ham": "ozalit çıkışı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 99,
+    "son": 114,
+    "tur": "beceri",
+    "ham": "Makine bakımını",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 178,
+    "son": 197,
+    "tur": "sart",
+    "ham": "Mesaiye kalabilecek",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 209,
+    "son": 224,
+    "tur": "sart",
+    "ham": "30-45 yaş arası",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 256,
+    "son": 266,
+    "tur": "sehir",
+    "ham": "Seyrantepe",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 87.7,
+  "zaman": "2026-12-23T17:25:34"
+ },
+ "isbul_100725": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 21,
+    "tur": "pozisyon",
+    "ham": "Bulaşıkhane Görevlisi",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 23,
+    "son": 32,
+    "tur": "sehir",
+    "ham": "Osmangazi",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 33,
+    "son": 40,
+    "tur": "sehir",
+    "ham": "Soğanlı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 41,
+    "son": 48,
+    "tur": "sehir",
+    "ham": "Botanik",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 72,
+    "son": 93,
+    "tur": "pozisyon",
+    "ham": "Bulaşıkhane görevlisi",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 117,
+    "son": 145,
+    "tur": "sart",
+    "ham": "Yakın lokasyonda ikamet eden",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 25.8,
+  "zaman": "2026-12-23T17:26:00"
+ },
+ "isbul_101231": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 18,
+    "son": 23,
+    "tur": "pozisyon",
+    "ham": "Şoför",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 41,
+    "son": 54,
+    "tur": "pozisyon",
+    "ham": "SERVİS ŞOFÖRÜ",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 109,
+    "son": 114,
+    "tur": "sart",
+    "ham": "SRC-1",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 116,
+    "son": 129,
+    "tur": "sart",
+    "ham": "SRC-2 belgesi",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 131,
+    "son": 150,
+    "tur": "sart",
+    "ham": "Psikoteknik Belgesi",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 154,
+    "son": 163,
+    "tur": "sart",
+    "ham": "İBB kartı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 171,
+    "son": 190,
+    "tur": "sart",
+    "ham": "D ve D1 ehliyetinde",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 220,
+    "son": 252,
+    "tur": "sart",
+    "ham": "Adli sicil kaydı ve arşivi temiz",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 263,
+    "son": 325,
+    "tur": "sart",
+    "ham": "5 yıl içinde ehliyetini herhangi bir sebepten kaptırmamış olan",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 371,
+    "son": 379,
+    "tur": "sehir",
+    "ham": "Ümraniye",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 439,
+    "son": 448,
+    "tur": "sehir",
+    "ham": "İçerenköy",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 110.6,
+  "zaman": "2026-12-23T17:27:51"
+ },
+ "isbul_102544": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 16,
+    "tur": "pozisyon",
+    "ham": "Muhasebe Elemanı",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 131,
+    "son": 147,
+    "tur": "pozisyon",
+    "ham": "MUHASEBE ELEMANI",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 67.9,
+  "zaman": "2026-12-23T17:28:59"
+ },
+ "isbul_101017": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 18,
+    "tur": "pozisyon",
+    "ham": "Muhasebe Sorumlusu",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 46,
+    "son": 60,
+    "tur": "beceri",
+    "ham": "genel muhasebe",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 393,
+    "son": 401,
+    "tur": "beceri",
+    "ham": "E-Fatura",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 403,
+    "son": 410,
+    "tur": "beceri",
+    "ham": "E-Arşiv",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 414,
+    "son": 422,
+    "tur": "beceri",
+    "ham": "E-Defter",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 845,
+    "son": 849,
+    "tur": "egitim",
+    "ham": "Lise",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 850,
+    "son": 865,
+    "tur": "egitim",
+    "ham": "Üniversitelerin",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 888,
+    "son": 896,
+    "tur": "bolum",
+    "ham": "Muhasebe",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 898,
+    "son": 905,
+    "tur": "bolum",
+    "ham": "İşletme",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 907,
+    "son": 914,
+    "tur": "bolum",
+    "ham": "İktisat",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 927,
+    "son": 941,
+    "tur": "beceri",
+    "ham": "Genel muhasebe",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1079,
+    "son": 1087,
+    "tur": "beceri",
+    "ham": "E-Fatura",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1089,
+    "son": 1096,
+    "tur": "beceri",
+    "ham": "E-Arşiv",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1100,
+    "son": 1108,
+    "tur": "beceri",
+    "ham": "E-Defter",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1201,
+    "son": 1205,
+    "tur": "beceri",
+    "ham": "LOGO",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1240,
+    "son": 1249,
+    "tur": "beceri",
+    "ham": "MS Office",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 1275,
+    "son": 1280,
+    "tur": "beceri",
+    "ham": "Excel",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 60.7,
+  "zaman": "2026-12-23T17:29:59"
+ },
+ "isbul_101014": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 23,
+    "tur": "pozisyon",
+    "ham": "Çağrı Merkezi Personeli",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 26,
+    "son": 33,
+    "tur": "sart",
+    "ham": "Almanca",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 122,
+    "son": 129,
+    "tur": "sart",
+    "ham": "Almanca",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 136,
+    "son": 159,
+    "tur": "pozisyon",
+    "ham": "Çağrı Merkezi Personeli",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 192,
+    "son": 199,
+    "tur": "beceri",
+    "ham": "Almanca",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 430,
+    "son": 440,
+    "tur": "maas",
+    "ham": "100.000 TL",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 65.1,
+  "zaman": "2026-12-23T17:31:04"
+ },
+ "isbul_100673": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 46,
+    "son": 66,
+    "tur": "pozisyon",
+    "ham": "Saç Tasarımı Mankeni",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 210,
+    "son": 233,
+    "tur": "sart",
+    "ham": "saçları uygun uzunlukta",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 562,
+    "son": 568,
+    "tur": "maas",
+    "ham": "1100TL",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 648,
+    "son": 653,
+    "tur": "sehir",
+    "ham": "Fatih",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 686,
+    "son": 717,
+    "tur": "sart",
+    "ham": "ulaşım açısından sorun olmaması",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 352.9,
+  "zaman": "2026-12-23T18:34:27"
+ },
+ "isbul_102432": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 43,
+    "tur": "pozisyon",
+    "ham": "Sigorta Ekspertiz Ofis ve Raporlama Elemanı",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 596,
+    "son": 618,
+    "tur": "egitim",
+    "ham": "4 yıllık lisans mezunu",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 661,
+    "son": 665,
+    "tur": "beceri",
+    "ham": "Word",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 669,
+    "son": 674,
+    "tur": "beceri",
+    "ham": "Excel",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 812,
+    "son": 829,
+    "tur": "sart",
+    "ham": "25 - 35 yaş arası",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 859,
+    "son": 887,
+    "tur": "sart",
+    "ham": "askerlik görevini tamamlamış",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 55.3,
+  "zaman": "2026-12-23T18:35:22"
+ },
+ "isbul_100939": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 11,
+    "tur": "pozisyon",
+    "ham": "Bilgi İşlem",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 7.3,
+  "zaman": "2026-12-23T18:35:29"
+ },
+ "isbul_100967": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 8,
+    "tur": "pozisyon",
+    "ham": "Sekreter",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 10,
+    "son": 18,
+    "tur": "pozisyon",
+    "ham": "Sekreter",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 355,
+    "son": 365,
+    "tur": "sehir",
+    "ham": "Beylikdüzü",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 367,
+    "son": 374,
+    "tur": "sehir",
+    "ham": "Yakuplu",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 13.2,
+  "zaman": "2026-12-23T18:35:43"
+ },
+ "isbul_102565": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 23,
+    "tur": "pozisyon",
+    "ham": "Grafik Tasarım Stajyeri",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 25,
+    "son": 47,
+    "tur": "pozisyon",
+    "ham": "STAJYER GRAFİK TASARIM",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 644,
+    "son": 655,
+    "tur": "egitim",
+    "ham": "Meslek Lise",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 657,
+    "son": 672,
+    "tur": "egitim",
+    "ham": "Çıraklık Eğitim",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 674,
+    "son": 683,
+    "tur": "egitim",
+    "ham": "Açık Lise",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 685,
+    "son": 709,
+    "tur": "egitim",
+    "ham": "İş-Kur Sertifikalı Mezun",
+    "kaynak": "elle"
+   },
+   {
+    "bas": 711,
+    "son": 732,
+    "tur": "egitim",
+    "ham": "Üniversite öğrenciler",
+    "kaynak": "elle"
+   }
+  ],
+  "sure_sn": 46.2,
+  "zaman": "2026-12-23T18:36:29"
+ },
+ "isbul_101075": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 40,
+    "tur": "pozisyon",
+    "ham": "Yetiştirilmek Üzere Personeller Aranıyor",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 215,
+    "son": 235,
+    "tur": "sart",
+    "ham": "askerlik tamamlanmış",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 253,
+    "son": 265,
+    "tur": "maas",
+    "ham": "asgari ücret",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 290,
+    "son": 296,
+    "tur": "maas",
+    "ham": "32.000",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 5.7,
+  "zaman": "2026-12-23T18:36:35"
+ },
+ "isbul_102368": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 19,
+    "tur": "pozisyon",
+    "ham": "Ön Muhasebe Elemanı",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 57,
+    "son": 72,
+    "tur": "sart",
+    "ham": "24-55 yaş arası",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 29.6,
+  "zaman": "2026-12-23T18:37:04"
+ },
+ "isbul_102487": {
+  "durum": "tamam",
+  "araliklar": [
+   {
+    "bas": 0,
+    "son": 21,
+    "tur": "pozisyon",
+    "ham": "Pedal Kesim Operatörü",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 116,
+    "son": 121,
+    "tur": "deneyim_istenen",
+    "ham": "2 yıl",
+    "kaynak": "oneri"
+   },
+   {
+    "bas": 157,
+    "son": 190,
+    "tur": "tecrube",
+    "ham": "kalıp bağlama konusunda tecrübeli",
+    "kaynak": "oneri"
+   }
+  ],
+  "sure_sn": 13.4,
+  "zaman": "2026-12-23T18:37:18"
+ }
+}

@@ -1,0 +1,290 @@
+[
+ {
+  "q": "İstanbul'da en az 2 yıl Python isteyen ilanlar",
+  "yorum": [
+   "yer: İstanbul",
+   "beceri: Python",
+   "deneyim: en az 2 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Ankara veya İzmir'de Excel ve SAP bilen muhasebe ilanları",
+  "yorum": [
+   "yer: Ankara VEYA İzmir",
+   "pozisyon: muhasebe",
+   "beceri: Excel VE SAP"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Python, Django ve PostgreSQL bilen backend developer ilanları",
+  "yorum": [
+   "pozisyon: backend developer",
+   "beceri: Python VE Django VE PostgreSQL"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Python, Java veya Go bilen yazılımcı ilanları",
+  "yorum": [
+   "pozisyon: yazılımcı",
+   "beceri: (Python VEYA Java VEYA Go)"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Python ve Django veya Flask bilen, en az 3 yıl deneyimli geliştirici",
+  "yorum": [
+   "pozisyon: geliştirici",
+   "beceri: Python VE (Django VEYA Flask)",
+   "deneyim: en az 3 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "C sınıfı ehliyet ve SRC isteyen şoför ilanları",
+  "yorum": [
+   "pozisyon: şoför",
+   "beceri: C Sınıfı Ehliyet VE SRC Belgesi"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "İstanbul hariç, B sınıfı ehliyetli satış temsilcisi ilanları",
+  "yorum": [
+   "hariç yer: İstanbul",
+   "pozisyon: satış temsilcisi",
+   "beceri: B Sınıfı Ehliyet"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "uzaktan çalışılabilen, İngilizce bilen müşteri temsilcisi ilanları",
+  "yorum": [
+   "yer: uzaktan",
+   "pozisyon: müşteri temsilcisi",
+   "beceri: İngilizce"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "uzaktan olmayan, İzmir'de garson veya aşçı ilanları",
+  "yorum": [
+   "yer: İzmir",
+   "uzaktan OLMAYAN",
+   "pozisyon: garson VEYA aşçı"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "2 yıllık deneyimime uygun Ankara'daki ilanlar",
+  "yorum": [
+   "yer: Ankara",
+   "deneyim: en fazla 2 yıl isteyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "deneyim şartı olmayan depo veya lojistik ilanları",
+  "yorum": [
+   "pozisyon: depo VEYA lojistik",
+   "deneyim: deneyim istemeyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "2 ile 5 yıl arası deneyim isteyen muhasebe ilanları",
+  "yorum": [
+   "pozisyon: muhasebe",
+   "deneyim: 2–5 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "en fazla 1 yıl deneyim isteyen, maaşı 40.000 TL üzeri ilanlar",
+  "yorum": [
+   "deneyim: en fazla 1 yıl isteyen",
+   "maaş ≥ 40.000 TRY"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Kocaeli, Bursa ya da Sakarya'da CNC operatörü ilanları",
+  "yorum": [
+   "yer: Kocaeli VEYA Bursa VEYA Sakarya",
+   "pozisyon: cnc operatörü",
+   "beceri: CNC"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "MS Office ve İngilizce bilen sekreter ya da yönetici asistanı ilanları",
+  "yorum": [
+   "pozisyon: sekreter VEYA yönetici asistanı",
+   "beceri: MS Office VE İngilizce"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Excel bilen ama SAP gerektirmeyen muhasebe ilanları",
+  "yorum": [
+   "pozisyon: muhasebe",
+   "beceri: Excel",
+   "hariç beceri: SAP"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "İngilizce ilanlarda Python ve AWS isteyen uzaktan işler",
+  "yorum": [
+   "yer: uzaktan",
+   "beceri: Python VE AWS",
+   "ilan dili: İngilizce"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Ankara ve İstanbul'da, Photoshop veya Illustrator bilen grafik tasarımcı ilanları, 30 bin TL üzeri",
+  "yorum": [
+   "yer: Ankara VEYA İstanbul",
+   "pozisyon: grafik tasarımcı",
+   "beceri: (Photoshop VEYA Illustrator)",
+   "maaş ≥ 30.000 TRY"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "remote Python or Go backend jobs with at least 3 years of experience",
+  "yorum": [
+   "yer: uzaktan",
+   "pozisyon: backend",
+   "beceri: (Python VEYA Go)",
+   "deneyim: en az 3 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "data scientist roles in London or Berlin requiring Python and SQL",
+  "yorum": [
+   "yer: London VEYA Berlin",
+   "pozisyon: data scientist",
+   "beceri: Python VE SQL"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Kubernetes, Docker and Terraform devops engineer jobs, salary over $120k",
+  "yorum": [
+   "pozisyon: devops engineer",
+   "beceri: Kubernetes VE Docker VE Terraform",
+   "maaş ≥ 120.000 USD"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "frontend developer jobs requiring React or Vue, not remote, in Amsterdam",
+  "yorum": [
+   "yer: Amsterdam",
+   "uzaktan OLMAYAN",
+   "pozisyon: frontend developer",
+   "beceri: (React VEYA Vue.js)"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "jobs for someone with 2 years of experience in Munich, excluding sales",
+  "yorum": [
+   "yer: Munich",
+   "hariç pozisyon: sales",
+   "deneyim: en fazla 2 yıl isteyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "entry level marketing or content writer jobs, English and German required",
+  "yorum": [
+   "pozisyon: marketing VEYA content writer",
+   "beceri: İngilizce VE Almanca",
+   "deneyim: deneyim istemeyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "senior Java developer between 5 and 8 years experience in Zurich, salary at least €100,000",
+  "yorum": [
+   "yer: Zurich",
+   "pozisyon: senior java developer",
+   "beceri: Java",
+   "deneyim: 5–8 yıl",
+   "maaş ≥ 100.000 EUR"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Turkish jobs in Istanbul for accounting with Logo or Mikro",
+  "yorum": [
+   "yer: İstanbul",
+   "pozisyon: accounting",
+   "beceri: (Logo VEYA Mikro)",
+   "ilan dili: Türkçe"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "İstanbul, Ankara veya uzaktan; Python ve (FastAPI veya Django) bilen, en az 2 en fazla 6 yıl deneyim isteyen, 60.000 TL üzeri maaşlı yazılım mühendisi ya da backend geliştirici ilanları",
+  "yorum": [
+   "yer: İstanbul VEYA Ankara VEYA uzaktan",
+   "pozisyon: yazılım mühendisi VEYA backend geliştirici",
+   "beceri: Python VE (FastAPI VEYA Django)",
+   "deneyim: 2–6 yıl",
+   "maaş ≥ 60.000 TRY"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "remote or Berlin, Python and SQL and (Airflow or dbt), data engineer, 3+ years, no more than 7 years",
+  "yorum": [
+   "yer: Berlin VEYA uzaktan",
+   "pozisyon: data engineer",
+   "beceri: Python VE SQL VE (Airflow VEYA dbt)",
+   "deneyim: 3–7 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Uzaktan olmayan, garson veya aşçı ilanlarından maaşı yazanlar hangileri?",
+  "yorum": [
+   "uzaktan OLMAYAN",
+   "pozisyon: garson VEYA aşçı",
+   "maaşı belirtilen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "remote data analyst jobs with a listed salary",
+  "yorum": [
+   "yer: uzaktan",
+   "pozisyon: data analyst",
+   "maaşı belirtilen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "C sınıfı ehliyet ve SRC isteyen, İstanbul hariç şoför ilanları",
+  "yorum": [
+   "hariç yer: İstanbul",
+   "pozisyon: şoför",
+   "beceri: C Sınıfı Ehliyet VE SRC Belgesi"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Ankara dışında depo elemanı ilanları",
+  "yorum": [
+   "hariç yer: Ankara",
+   "pozisyon: depo elemanı"
+  ],
+  "hatalar": []
+ }
+]

@@ -1,0 +1,34 @@
+# Sık geçen ilçe / semt -> il. (Tam liste değil; ilanlarda en çok geçenler.)
+İstanbul: [Adalar, Arnavutköy, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir,
+  Bayrampaşa, Beşiktaş, Beykoz, Beylikdüzü, Beyoğlu, Büyükçekmece, Çatalca, Çekmeköy, Esenler,
+  Esenyurt, Eyüpsultan, Eyüp, Fatih, Gaziosmanpaşa, Güngören, Kadıköy, Kağıthane, Kartal,
+  Küçükçekmece, Maltepe, Pendik, Sancaktepe, Sarıyer, Silivri, Sultanbeyli, Sultangazi, Şile,
+  Şişli, Tuzla, Ümraniye, Üsküdar, Zeytinburnu, Levent, Maslak, Mecidiyeköy, İkitelli, Hadımköy,
+  Halkalı, Merter, Kozyatağı, Göztepe, Topkapı, Dudullu, Yenibosna, Florya, Etiler, Nişantaşı,
+  Taksim, Kavacık, Altunizade]
+Ankara: [Altındağ, Çankaya, Etimesgut, Gölbaşı, Keçiören, Mamak, Pursaklar, Sincan, Yenimahalle,
+  Polatlı, Beypazarı, Kızılay, Ostim, İvedik, Balgat, Batıkent, Kahramankazan, Temelli]
+İzmir: [Balçova, Bayraklı, Bornova, Buca, Çiğli, Gaziemir, Karabağlar, Karşıyaka, Konak,
+  Menemen, Narlıdere, Torbalı, Kemalpaşa, Aliağa, Urla, Çeşme, Menderes, Ödemiş, Alsancak]
+Kocaeli: [Gebze, Darıca, Dilovası, Çayırova, Körfez, Derince, Gölcük, Kartepe, Başiskele, Kandıra]
+Bursa: [Nilüfer, Osmangazi, Yıldırım, İnegöl, Gemlik, Mudanya, Gürsu, Kestel, Mustafakemalpaşa]
+Tekirdağ: [Çorlu, Çerkezköy, Ergene, Süleymanpaşa, Kapaklı, Malkara]
+Antalya: [Muratpaşa, Konyaaltı, Kepez, Alanya, Manavgat, Kemer, Serik, Kaş, Belek]
+Muğla: [Bodrum, Marmaris, Fethiye, Dalaman, Datça, Milas, Menteşe, Ortaca, Köyceğiz]
+Aydın: [Kuşadası, Didim, Efeler, Nazilli, Söke]
+Konya: [Selçuklu, Meram, Karatay]
+Gaziantep: [Şahinbey, Şehitkamil, Nizip]
+Kayseri: [Melikgazi, Kocasinan, Talas]
+Manisa: [Yunusemre, Şehzadeler, Akhisar, Turgutlu, Salihli]
+Sakarya: [Serdivan, Adapazarı, Hendek, Arifiye, Akyazı]
+Balıkesir: [Bandırma, Edremit, Ayvalık, Karesi, Altıeylül]
+Çanakkale: [Biga]
+Denizli: [Pamukkale, Merkezefendi]
+Mersin: [Tarsus, Mezitli, Toroslar, Erdemli, Silifke]
+Adana: [Seyhan, Çukurova, Yüreğir, Sarıçam, Ceyhan]
+Hatay: [Antakya, İskenderun, Dörtyol]
+Samsun: [Atakum, İlkadım, Canik, Bafra]
+Eskişehir: [Tepebaşı, Odunpazarı]
+Trabzon: [Ortahisar, Akçaabat]
+Zonguldak: [Ereğli, Çaycuma]
+Yalova: [Çiftlikköy, Altınova]

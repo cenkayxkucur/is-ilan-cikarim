@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Gizli bilgiler
+.env
+!.env.example
+.streamlit/secrets.toml
+
+# İlan metinleri yeniden dağıtılmaz (kaynakların kullanım koşulları); toplama betikleriyle yeniden üretilir
+data/raw/
+data/interim/
+data/db/
+data/egitim/ilanlar.json
+results/cikarimlar/
+results/cikarimlar_canli/
+
+# Eğitilmiş modeller (GitHub dosya sınırını aşar); scripts/ince_ayar.py ile üretilir
+modeller/
+
+# Yerel / kişisel: teslim belgeleri (öğrenci numaraları, YZ diyalog kaydı), çalışma notları, etiket yedekleri
+docs/teslim/
+docs/rapor/rapor.md
+docs/PROJE_OZETI.md
+docs/DEMO_AKISI.md
+docs/EKRAN_GORUNTULERI.md
+PROJE_PLANI.md
+scripts/teslim_html.py
+scripts/teslim_pdf.py
+data/egitim/yedek/
+.claude/

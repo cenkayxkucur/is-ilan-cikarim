@@ -1,0 +1,205 @@
+{
+ "deneyim": [
+  {
+   "seviye": "L1",
+   "uzunluk": 1,
+   "aciklama": "sayı + yıl/sene/ay (kısıt yok)",
+   "eslesme": 50,
+   "kapsanan_ilan": 45,
+   "kapsama_orani": 0.225,
+   "P": 0.6153846153846154,
+   "R": 1.0,
+   "F1": 0.761904761904762,
+   "TP": 8,
+   "FP": 5,
+   "FN": 0,
+   "ornek_fp": [
+    "eman arıyorum. eğer iş tecrübeniz yoksa 3 aylık ücretsiz eğitim alıp daha sonrasında de",
+    "Satış Temsilcisi Tüccar Plasiyer  12 YILDIR AKARYAKIT SEKTÖRÜNDE HİZMET VERMEKTEYİZ",
+    " için askerliğini tamamlamış veya en az 2 yıl tecilli olması Sunduklarımız Çalışma Şe",
+    "e+ssk+yemek+kalacak yer+erken emeklilik Altı ayda bir maaş ikramiye + yurt dışı sefer pri",
+    "ATIK YAĞ TOPLAMA ŞOFÖRÜ Kolza Biodizel, 20 yılı aşkın süredir Türkiye genelinde bitkise"
+   ]
+  },
+  {
+   "seviye": "L2",
+   "uzunluk": 2,
+   "aciklama": "aynı cümlede SONRA deneyim/tecrübe sözcüğü",
+   "eslesme": 32,
+   "kapsanan_ilan": 31,
+   "kapsama_orani": 0.155,
+   "P": 0.875,
+   "R": 0.875,
+   "F1": 0.875,
+   "TP": 7,
+   "FP": 1,
+   "FN": 1,
+   "ornek_fp": [
+    "eman arıyorum. eğer iş tecrübeniz yoksa 3 aylık ücretsiz eğitim alıp daha sonrasında de"
+   ]
+  },
+  {
+   "seviye": "L3",
+   "uzunluk": 3,
+   "aciklama": "hemen sonraki 0-3 sözcük içinde deneyim/tecrübe",
+   "eslesme": 29,
+   "kapsanan_ilan": 29,
+   "kapsama_orani": 0.145,
+   "P": 1.0,
+   "R": 0.875,
+   "F1": 0.9333333333333333,
+   "TP": 7,
+   "FP": 0,
+   "FN": 1,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "L4",
+   "uzunluk": 4,
+   "aciklama": "L3 + öncül niceleyici (en az / minimum)",
+   "eslesme": 25,
+   "kapsanan_ilan": 25,
+   "kapsama_orani": 0.125,
+   "P": 1.0,
+   "R": 0.75,
+   "F1": 0.8571428571428571,
+   "TP": 6,
+   "FP": 0,
+   "FN": 2,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "KASKAD L4→L1",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 0.6666666666666666,
+   "R": 1.0,
+   "F1": 0.8,
+   "TP": 8,
+   "FP": 4,
+   "FN": 0
+  },
+  {
+   "seviye": "KASKAD L4→L2",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 0.875,
+   "R": 0.875,
+   "F1": 0.875,
+   "TP": 7,
+   "FP": 1,
+   "FN": 1
+  }
+ ],
+ "sehir": [
+  {
+   "seviye": "S1",
+   "uzunluk": 1,
+   "aciklama": "sözlük adı, büyük/küçük harf duyarsız, her ek",
+   "eslesme": 215,
+   "kapsanan_ilan": 91,
+   "kapsama_orani": 0.455,
+   "P": 0.7619047619047619,
+   "R": 0.9411764705882353,
+   "F1": 0.8421052631578947,
+   "TP": 16,
+   "FP": 5,
+   "FN": 1,
+   "ornek_fp": [
+    "NLAR⚓ MAAŞ SSK ZORUNLUDUR Prim YEMEK VE KONAKLAMA Deneyimli veya yetiştirilmeye yönel",
+    "im Personeli  Şirketimizin Yüzbaşı Mah. Bingöl Caddesinde bulunan Kuruyemiş, Lokum, Çi",
+    "yabilecek, Yatılı olarak çalışabilecek (konaklama ihtiyacı olan adaylar için kalacak ",
+    "ılı kalmak isteyen personellerimiz için Konaklama/Lojman imkanı Yemek ve Ulaşım deste",
+    "rsus / Mersin. Seferlerin önemli bölümü Çukurova ve İç Anadolu bölgesine yapılır; şoförl",
+    "e geri kazanım faaliyetlerini sürdüren; İstanbul merkezli, 81 ilde faaliyet gösteren, 18"
+   ]
+  },
+  {
+   "seviye": "S2",
+   "uzunluk": 2,
+   "aciklama": "büyük harfle yazılmış ad + yalnız geçerli hal ekleri",
+   "eslesme": 214,
+   "kapsanan_ilan": 88,
+   "kapsama_orani": 0.44,
+   "P": 0.7619047619047619,
+   "R": 0.9411764705882353,
+   "F1": 0.8421052631578947,
+   "TP": 16,
+   "FP": 5,
+   "FN": 1,
+   "ornek_fp": [
+    "sal temsil ve resmî iletişim becerisi · Uzaktan çalışma becerisi · Raporlama becerisi · Bilgisa",
+    "im Personeli  Şirketimizin Yüzbaşı Mah. Bingöl Caddesinde bulunan Kuruyemiş, Lokum, Çi",
+    "tır. Çalışma tamamen ofis ortamındadır; uzaktan çalışma bulunmamaktadır. Ön görüşmesi olumlu ol",
+    "rsus / Mersin. Seferlerin önemli bölümü Çukurova ve İç Anadolu bölgesine yapılır; şoförl",
+    "e geri kazanım faaliyetlerini sürdüren; İstanbul merkezli, 81 ilde faaliyet gösteren, 18"
+   ]
+  },
+  {
+   "seviye": "S3",
+   "uzunluk": 3,
+   "aciklama": "S2 + belirsiz adlarda bağlam şartı + kişi/adres istisnası + 'Konum:' öncül şablonu",
+   "eslesme": 236,
+   "kapsanan_ilan": 87,
+   "kapsama_orani": 0.435,
+   "P": 0.8,
+   "R": 0.9411764705882353,
+   "F1": 0.8648648648648648,
+   "TP": 16,
+   "FP": 4,
+   "FN": 1,
+   "ornek_fp": [
+    "sal temsil ve resmî iletişim becerisi · Uzaktan çalışma becerisi · Raporlama becerisi · Bilgisa",
+    "tır. Çalışma tamamen ofis ortamındadır; uzaktan çalışma bulunmamaktadır. Ön görüşmesi olumlu ol",
+    "rsus / Mersin. Seferlerin önemli bölümü Çukurova ve İç Anadolu bölgesine yapılır; şoförl",
+    "e geri kazanım faaliyetlerini sürdüren; İstanbul merkezli, 81 ilde faaliyet gösteren, 18"
+   ]
+  },
+  {
+   "seviye": "S4",
+   "uzunluk": 4,
+   "aciklama": "S3 + her adda konum bağlamı (bulunma eki ya da ofis/şube/bölge...)",
+   "eslesme": 187,
+   "kapsanan_ilan": 78,
+   "kapsama_orani": 0.39,
+   "P": 0.7647058823529411,
+   "R": 0.7647058823529411,
+   "F1": 0.7647058823529412,
+   "TP": 13,
+   "FP": 4,
+   "FN": 4,
+   "ornek_fp": [
+    "sal temsil ve resmî iletişim becerisi · Uzaktan çalışma becerisi · Raporlama becerisi · Bilgisa",
+    "tır. Çalışma tamamen ofis ortamındadır; uzaktan çalışma bulunmamaktadır. Ön görüşmesi olumlu ol",
+    "rsus / Mersin. Seferlerin önemli bölümü Çukurova ve İç Anadolu bölgesine yapılır; şoförl",
+    "e geri kazanım faaliyetlerini sürdüren; İstanbul merkezli, 81 ilde faaliyet gösteren, 18"
+   ]
+  },
+  {
+   "seviye": "KASKAD S4→S1",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 0.6956521739130435,
+   "R": 0.9411764705882353,
+   "F1": 0.7999999999999999,
+   "TP": 16,
+   "FP": 7,
+   "FN": 1
+  },
+  {
+   "seviye": "KASKAD S4→S2",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 0.7619047619047619,
+   "R": 0.9411764705882353,
+   "F1": 0.8421052631578947,
+   "TP": 16,
+   "FP": 5,
+   "FN": 1
+  }
+ ]
+}

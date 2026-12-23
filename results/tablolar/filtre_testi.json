@@ -1,0 +1,322 @@
+{
+ "İstanbul'da en az 2 yıl Python isteyen ilanlar": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Ankara veya İzmir'de Excel ve SAP bilen muhasebe ilanları": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Python, Django ve PostgreSQL bilen backend developer ilanları": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Python, Java veya Go bilen yazılımcı ilanları": {
+  "kural": 48,
+  "hibrit": 59,
+  "ner_gliner_baglam": 43
+ },
+ "Python ve Django veya Flask bilen, en az 3 yıl deneyimli geliştirici": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 1
+ },
+ "C sınıfı ehliyet ve SRC isteyen şoför ilanları": {
+  "kural": 6,
+  "hibrit": 6,
+  "ner_gliner_baglam": 2
+ },
+ "İstanbul hariç, B sınıfı ehliyetli satış temsilcisi ilanları": {
+  "kural": 4,
+  "hibrit": 4,
+  "ner_gliner_baglam": 1
+ },
+ "uzaktan çalışılabilen, İngilizce bilen müşteri temsilcisi ilanları": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "uzaktan olmayan, İzmir'de garson veya aşçı ilanları": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 0
+ },
+ "2 yıllık deneyimime uygun Ankara'daki ilanlar": {
+  "kural": 56,
+  "hibrit": 56,
+  "ner_gliner_baglam": 57
+ },
+ "deneyim şartı olmayan depo veya lojistik ilanları": {
+  "kural": 17,
+  "hibrit": 19,
+  "ner_gliner_baglam": 13
+ },
+ "2 ile 5 yıl arası deneyim isteyen muhasebe ilanları": {
+  "kural": 5,
+  "hibrit": 7,
+  "ner_gliner_baglam": 6
+ },
+ "en fazla 1 yıl deneyim isteyen, maaşı 40.000 TL üzeri ilanlar": {
+  "kural": 79,
+  "hibrit": 79,
+  "ner_gliner_baglam": 79
+ },
+ "Kocaeli, Bursa ya da Sakarya'da CNC operatörü ilanları": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "MS Office ve İngilizce bilen sekreter ya da yönetici asistanı ilanları": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Excel bilen ama SAP gerektirmeyen muhasebe ilanları": {
+  "kural": 15,
+  "hibrit": 16,
+  "ner_gliner_baglam": 11
+ },
+ "İngilizce ilanlarda Python ve AWS isteyen uzaktan işler": {
+  "kural": 12,
+  "hibrit": 12,
+  "ner_gliner_baglam": 2
+ },
+ "Ankara ve İstanbul'da, Photoshop veya Illustrator bilen grafik tasarımcı ilanları, 30 bin TL üzeri": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 1
+ },
+ "remote Python or Go backend jobs with at least 3 years of experience": {
+  "kural": 12,
+  "hibrit": 13,
+  "ner_gliner_baglam": 11
+ },
+ "data scientist roles in London or Berlin requiring Python and SQL": {
+  "kural": 2,
+  "hibrit": 2,
+  "ner_gliner_baglam": 2
+ },
+ "Kubernetes, Docker and Terraform devops engineer jobs, salary over $120k": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 0
+ },
+ "frontend developer jobs requiring React or Vue, not remote, in Amsterdam": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "jobs for someone with 2 years of experience in Munich, excluding sales": {
+  "kural": 5,
+  "hibrit": 5,
+  "ner_gliner_baglam": 4
+ },
+ "entry level marketing or content writer jobs, English and German required": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 1
+ },
+ "senior Java developer between 5 and 8 years experience in Zurich, salary at least €100,000": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Turkish jobs in Istanbul for accounting with Logo or Mikro": {
+  "kural": 4,
+  "hibrit": 4,
+  "ner_gliner_baglam": 3
+ },
+ "İstanbul, Ankara veya uzaktan; Python ve (FastAPI veya Django) bilen, en az 2 en fazla 6 yıl deneyim isteyen, 60.000 TL üzeri maaşlı yazılım mühendisi ya da backend geliştirici ilanları": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "remote or Berlin, Python and SQL and (Airflow or dbt), data engineer, 3+ years, no more than 7 years": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 0
+ },
+ "Uzaktan olmayan, garson veya aşçı ilanlarından maaşı yazanlar hangileri?": {
+  "kural": 12,
+  "hibrit": 13,
+  "ner_gliner_baglam": 11
+ },
+ "remote data analyst jobs with a listed salary": {
+  "kural": 4,
+  "hibrit": 5,
+  "ner_gliner_baglam": 3
+ },
+ "C sınıfı ehliyet ve SRC isteyen, İstanbul hariç şoför ilanları": {
+  "kural": 6,
+  "hibrit": 6,
+  "ner_gliner_baglam": 2
+ },
+ "Ankara dışında depo elemanı ilanları": {
+  "kural": 18,
+  "hibrit": 20,
+  "ner_gliner_baglam": 14
+ },
+ "Excel Word PowerPoint ve Outlook bilen ofis elemanı ilanları": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 1
+ },
+ "React, Angular, Vue.js veya Svelte bilen frontend geliştirici": {
+  "kural": 24,
+  "hibrit": 24,
+  "ner_gliner_baglam": 23
+ },
+ "Java ve Spring ile Kafka ya da RabbitMQ, Docker ve Kubernetes bilen backend developer": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Bursa'da en az 5 yıl deneyimli kaynakçı veya CNC torna operatörü": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Gebze, Kadıköy veya Çorlu'daki depo elemanı ilanları": {
+  "kural": 11,
+  "hibrit": 13,
+  "ner_gliner_baglam": 8
+ },
+ "Antalya ve Muğla dışında garson ilanları": {
+  "kural": 13,
+  "hibrit": 14,
+  "ner_gliner_baglam": 12
+ },
+ "3 yıldan fazla deneyim isteyen, Logo veya Netsis bilen muhasebe uzmanı": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "maaşı en az 50 bin TL olan İzmir'deki satış danışmanı ilanları": {
+  "kural": 1,
+  "hibrit": 1,
+  "ner_gliner_baglam": 0
+ },
+ "D sınıfı ehliyet, SRC ve psikoteknik belgesi olan otobüs şoförü": {
+  "kural": 3,
+  "hibrit": 3,
+  "ner_gliner_baglam": 1
+ },
+ "yeni mezun, İngilizce veya Almanca bilen çağrı merkezi ilanları": {
+  "kural": 3,
+  "hibrit": 5,
+  "ner_gliner_baglam": 2
+ },
+ "uzaktan çalışabileceğim sosyal medya uzmanı veya grafik tasarımcı işleri": {
+  "kural": 6,
+  "hibrit": 10,
+  "ner_gliner_baglam": 3
+ },
+ "AutoCAD ve SolidWorks bilen makine mühendisi, İstanbul veya Kocaeli": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Python Pandas NumPy and SQL data analyst jobs in Amsterdam or remote": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "machine learning engineer with PyTorch or TensorFlow, 4+ years, Paris, London or Zurich": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "customer success manager jobs without German, not in Berlin": {
+  "kural": 13,
+  "hibrit": 15,
+  "ner_gliner_baglam": 11
+ },
+ "product manager or project manager roles, at least 5 years, salary above €90K": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "junior QA engineer jobs requiring Selenium or Cypress and Jira, up to 2 years of experience": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "on-site site reliability engineer in Munich with Linux, Kubernetes and Terraform": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "English jobs for accountants with IFRS and SAP, London": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "İstanbul'da React Native veya Flutter bilen, 2-4 yıl deneyimli mobil uygulama geliştirici, 70.000 TL üzeri": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "izmir ya da manisa'da forklift ehliyeti olan depo sorumlusu": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "HTML, CSS, JavaScript, TypeScript, React ve Next.js bilen web developer ilanları": {
+  "kural": 2,
+  "hibrit": 2,
+  "ner_gliner_baglam": 0
+ },
+ "Photoshop & Illustrator & Figma bilen tasarımcı; uzaktan veya Ankara": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "en az 1 yıl deneyimli, MS Office bilen, İstanbul Anadolu yakasında sekreter": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "Ankara hariç her yerde, SAP veya Logo bilen muhasebe müdürü, maaşı 80 bin TL üzeri": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "deneyimsiz çalışabileceğim kasiyer, garson ya da barista işleri": {
+  "kural": 19,
+  "hibrit": 20,
+  "ner_gliner_baglam": 15
+ },
+ "Go or Rust backend engineer, remote, 5+ years, salary over $150,000": {
+  "kural": 3,
+  "hibrit": 3,
+  "ner_gliner_baglam": 4
+ },
+ "nurse or caregiver jobs in Dublin, no experience required": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "business development or account executive roles in Paris and Madrid, French and Spanish required": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "security analyst jobs excluding London, with SIEM or Splunk, 2 to 5 years": {
+  "kural": 3,
+  "hibrit": 4,
+  "ner_gliner_baglam": 1
+ },
+ "Kotlin veya Swift ile mobil geliştirici, en fazla 3 yıl deneyim, İstanbul": {
+  "kural": 0,
+  "hibrit": 0,
+  "ner_gliner_baglam": 0
+ },
+ "AWS, Azure veya GCP ile Terraform bilen DevOps mühendisi, Berlin ya da uzaktan, 4 yıl ve üzeri": {
+  "kural": 3,
+  "hibrit": 3,
+  "ner_gliner_baglam": 0
+ }
+}

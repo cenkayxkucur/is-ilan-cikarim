@@ -1,0 +1,198 @@
+# Meslek grubu (aile) sözlüğü — Türkçe + İngilizce unvan terimleri.
+# Yapı ISCO-08 ana/alt gruplarını örnek alır (isco alanı en yakın kod; bilgi amaçlı).
+# Eşleşme: pozisyon metni ve terim aynı katlamadan geçer (küçük harf + Türkçe karakter sadeleştirme:
+# "Şoför" = "sofor"); terimin son sözcüğüne en çok 8 harflik ek izin verilir ("şoför" -> "şoförü").
+# "=" ile başlayan terim ek almaz, tam sözcük olmalıdır ("=java" javascript'i yakalamaz).
+# Kaynak: genel bilgi + 280 ilanın pozisyon listesi (test dahil; teste özgü çok sözcüklü terimler
+# sonradan çıkarıldı — raporda belirtilir).
+# Bir unvan birden çok aileye girebilir ("bilgisayar mühendisi" -> yazılım + BT altyapı + siber güvenlik).
+gruplar:
+  yazilim:
+    ad: Yazılım Geliştirme
+    en: Software Development
+    isco: "2512"
+    terimler: [yazılım, yazılımcı, programcı, programmer, developer, geliştirici, "=dev", software, backend,
+               back-end, back end, frontend, front-end, front end, full stack, fullstack, full-stack, arka uç,
+               ön yüz, mobil uygulama, mobile developer, "=ios", android, web developer, web geliştirici, wordpress,
+               "=java", "=c#", ".net", python developer, kotlin, rails, angular, react, analista programador,
+               "=qa", test automation, yazılım test, product engineer, tech lead, bilgisayar mühendis,
+               computer engineer, computer science, creative technologist]
+  bt_altyapi:
+    ad: BT Altyapı, Sistem ve Bulut
+    en: IT Infrastructure, Systems & Cloud
+    isco: "2522"
+    terimler: [sistem mühendis, sistem yönetici, sistem uzman, system engineer, systems engineer,
+               system administrator, sysadmin, devops, site reliability, "=sre", cloud, bulut, solution architect,
+               solutions architect, it architect, it solution, network, ağ yönetici, ağ uzman, bilgi işlem,
+               data center, veri merkezi, platform engineer, infrastructure, altyapı, bilgisayar mühendis,
+               computer engineer, solutions engineer]
+  siber:
+    ad: Siber Güvenlik
+    en: Cybersecurity
+    isco: "2529"
+    terimler: [siber güvenlik, bilgi güvenliği, cyber security, cybersecurity, security engineer, security analyst,
+               pentest, pentester, penetration test, sızma test, "=soc", bilgisayar mühendis, computer engineer]
+  veri_yz:
+    ad: Veri Bilimi ve Yapay Zekâ
+    en: Data Science & AI
+    isco: "2511"
+    terimler: [data scientist, veri bilim, data analyst, veri analist, data engineer, veri mühendis, machine learning,
+               makine öğrenme, "=ml", ml engineer, yapay zeka, yapay zekâ, "=ai", applied scientist, applied science,
+               quantitative, business intelligence, iş zekası, digital insights]
+  bt_destek:
+    ad: BT Destek
+    en: IT Support
+    isco: "3512"
+    terimler: [service desk, help desk, helpdesk, it support, teknik destek, bilgi işlem, desktop support]
+  urun_proje:
+    ad: Ürün ve Proje Yönetimi
+    en: Product & Project Management
+    isco: "1219"
+    terimler: [product manager, ürün yönetici, ürün müdür, project manager, proje yönetici, proje müdür,
+               scrum master, product owner, head of product, program manager]
+  tasarim:
+    ad: Tasarım
+    en: Design
+    isco: "2166"
+    terimler: [tasarım, tasarımcı, designer, design, grafik, graphic, "=ux", "=ui", iç mimar, interior,
+               web editor, "=cad"]
+  muhendislik:
+    ad: Mühendislik (Makine, Elektrik, İnşaat, Yer Bilimleri, Havacılık)
+    en: Engineering (Mechanical, Electrical, Civil, Earth Sciences, Aerospace)
+    isco: "2144"
+    terimler: [makine mühendis, mechanical engineer, elektrik mühendis, elektronik mühendis, electrical engineer, inşaat mühendis, civil engineer, maden mühendis, mining engineer, jeoloji,
+               jeofizik, geolog, endüstri mühendis, industrial engineer, kimya mühendis, chemical engineer,
+               aerospace, havacılık, structures, materials, thermal, automation engineer,
+               otomasyon mühendis, ait mechanical, systems engineer, "=mbse"]
+  muhasebe_finans:
+    ad: Muhasebe, Finans ve Sigorta
+    en: Accounting, Finance & Insurance
+    isco: "2411"
+    terimler: [muhasebe, muhasebeci, ön muhasebe, accountant, accounting, bookkeep, vergi, finans, finance,
+               financial, auditor, denetçi, internal audit, mali müşavir, bütçe, trader, sigorta, insurance,
+               ekspertiz, banking, bankacı]
+  satis:
+    ad: Satış ve İş Geliştirme
+    en: Sales & Business Development
+    isco: "3322"
+    terimler: [satış, satis, sales, plasiyer, account executive, account manager, business development,
+               iş geliştirme, pazarlamacı, mümessil, tüccar, satış ortağı, partner manager, partnerships,
+               kurumsal satış, satış danışman, satış temsilci]
+  pazarlama:
+    ad: Pazarlama, Reklam ve İletişim
+    en: Marketing, Advertising & Communications
+    isco: "2431"
+    terimler: [pazarlama, marketing, reklam, advertising, sosyal medya, social media, içerik, content, copywriter,
+               writer, "=pr", halkla ilişkiler, public relations, brand, marka, growth, e ticaret, e-ticaret,
+               eticaret, ecommerce, e-commerce, kurumsal iletişim, dijital, "=seo", events manager, etkinlik, editör]
+  musteri:
+    ad: Müşteri Hizmetleri ve Çağrı Merkezi
+    en: Customer Service & Call Center
+    isco: "4222"
+    terimler: [çağrı merkezi, call center, müşteri temsilci, müşteri hizmet, customer service, customer success,
+               customer support, canlı destek, karşılama, danışma görevli]
+  ik:
+    ad: İnsan Kaynakları
+    en: Human Resources
+    isco: "2423"
+    terimler: [insan kaynakları, "=ik", human resources, "=hr", recruiter, talent acquisition, işe alım,
+               personel müdür]
+  ofis:
+    ad: Ofis ve İdari Destek
+    en: Office & Administrative Support
+    isco: "4120"
+    terimler: [sekreter, secretary, asistan, assistant, yönetici asistan, executive assistant, office, ofis,
+               facilities, document controller, chief of staff, raportör, raporlama eleman, idari, administrative,
+               registry operations]
+  lojistik:
+    ad: Lojistik, Depo ve Dış Ticaret
+    en: Logistics, Warehouse & Foreign Trade
+    isco: "4321"
+    terimler: [lojistik, logistics, depo, warehouse, sevkiyat, supply chain, tedarik zinciri, dış ticaret,
+               ihracat, ithalat, foreign trade, export, forklift, dağıtım eleman, kitap dağıtım]
+  sofor:
+    ad: Şoförlük ve Ulaştırma
+    en: Driving & Transport
+    isco: "8322"
+    terimler: [şoför, şöför, sürücü, driver, kurye, motokurye, courier, "=tır", kamyon, tanker]
+  uretim:
+    ad: Üretim ve Makine Operatörlüğü
+    en: Production & Machine Operation
+    isco: "8189"
+    terimler: [üretim, üreetim, operatör, operator, cnc, pres, torna, freze, lazer, montaj, assembly, imalat,
+               galvaniz, kalite kontrol, quality control, genel işçi, genel işci, işçi, işci, production,
+               manufacturing, "=ctp", pedal kesim, kesim, boya teknisyen, inspector, vasıflı vasıfsız]
+  usta:
+    ad: Usta, Teknisyen ve Zanaat
+    en: Skilled Trades, Technicians & Crafts
+    isco: "7000"
+    terimler: [usta, kaynakçı, kaynak, welder, mobilya, marangoz, carpenter, tesisat, elektrikçi, electrician,
+               çırak, kalfa, teknisyen, technician, boya ustası]
+  tekstil:
+    ad: Tekstil ve Konfeksiyon
+    en: Textile & Apparel
+    isco: "7533"
+    terimler: [tekstil, textile, overlok, düz makine, dikiş, dikim, konfeksiyon, ütü, modelist, sewing]
+  saglik:
+    ad: Sağlık, Bakım ve Sosyal Hizmet
+    en: Healthcare, Care & Social Work
+    isco: "5321"
+    terimler: [sağlık, hemşire, nurse, yaşlı bakım, hasta bakıcı, hasta bakım, bakıcı, caregiver, doktor, doctor,
+               hekim, eczacı, pharmacist, tıbbi, sosyal hizmet, sosyal çalışmacı, psikolog, psychologist,
+               fizyoterapist, physiotherapist, healthcare]
+  guzellik:
+    ad: Güzellik ve Kişisel Bakım
+    en: Beauty & Personal Care
+    isco: "5142"
+    terimler: [kuaför, berber, estetisyen, güzellik, beauty, masöz, masör, masaj, massage, cilt bakım, manikür]
+  yiyecek:
+    ad: Yiyecek-İçecek ve Konaklama
+    en: Food Service & Hospitality
+    isco: "5120"
+    terimler: [garson, komi, aşçı, aşcı, ascı, chef, "=cook", barista, barmen, bartender, waiter, bulaşıkhane,
+               kantin, mutfak, kitchen, otel, hotel, resepsiyon, reception, yemek dağıtım]
+  guvenlik_temizlik:
+    ad: Güvenlik ve Temizlik Hizmetleri
+    en: Security & Cleaning Services
+    isco: "5414"
+    terimler: [güvenlik görevli, özel güvenlik, security guard, gözetim, bekçi, temizlik, cleaning, cleaner,
+               çay kahve, çaycı]
+  isg:
+    ad: İş Sağlığı ve Güvenliği
+    en: Occupational Health & Safety
+    isco: "2263"
+    terimler: [iş güvenliği, "=isg", occupational safety, health and safety, "=hse", "=ehs"]
+  egitim:
+    ad: Eğitim
+    en: Education
+    isco: "2330"
+    terimler: [öğretmen, teacher, eğitmen, trainer, instructor, akademisyen, tutor]
+  hukuk:
+    ad: Hukuk, Sözleşme ve Kamu Politikası
+    en: Legal, Contracts & Public Policy
+    isco: "2611"
+    terimler: [avukat, lawyer, attorney, hukuk, legal, contract manager, sözleşme, compliance, uyum, policy]
+  perakende:
+    ad: Perakende ve Mağazacılık
+    en: Retail & Store Operations
+    isco: "5223"
+    terimler: [mağaza, store, retail, kasiyer, cashier, reyon, pompacı, akaryakıt, parfüm]
+  arastirma:
+    ad: Araştırma ve Bilim
+    en: Research & Science
+    isco: "2131"
+    terimler: [research, araştırma, scientist, bioengineer, biyoloji, biology, "=lab", laboratuvar, molecular,
+               robotics, robotik]
+  sanat_medya:
+    ad: Sanat, Medya ve Eğlence
+    en: Arts, Media & Entertainment
+    isco: "2655"
+    terimler: [oyuncu, actor, figüran, yönetmen, tiyatro, fotoğraf, photograph, "=model", manken, video,
+               içerik üretici, müzisyen, musician]
+  yonetim:
+    ad: Yönetim ve Operasyon
+    en: Management & Operations
+    isco: "1120"
+    terimler: [bölge müdür, genel müdür, general manager, operations manager, operations lead, operations strategy,
+               business operations, operasyon, ekip lider, team lead, chief, head of, co founder, co-founder,
+               saha yönetici, saha operasyon, strategy, director, direktör]

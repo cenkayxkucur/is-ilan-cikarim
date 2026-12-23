@@ -1,0 +1,9 @@
+{
+ "kural": 28.9,
+ "ner_bert": 31.2,
+ "ner_gliner": 28.9,
+ "ner_gliner_baglam": 32.2,
+ "hibrit": 12.7,
+ "gliner_ince": 33.4,
+ "berturk_ince": 82.7
+}

@@ -1,0 +1,181 @@
+[
+ {
+  "q": "Excel Word PowerPoint ve Outlook bilen ofis elemanı ilanları",
+  "yorum": [
+   "pozisyon: ofis elemanı",
+   "beceri: Excel VE Word VE PowerPoint VE Outlook"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "React, Angular, Vue.js veya Svelte bilen frontend geliştirici",
+  "yorum": [
+   "pozisyon: frontend geliştirici",
+   "beceri: (React VEYA Angular VEYA Vue.js VEYA Svelte)"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Java ve Spring ile Kafka ya da RabbitMQ, Docker ve Kubernetes bilen backend developer",
+  "yorum": [
+   "pozisyon: backend developer",
+   "beceri: Java VE Spring VE (Kafka VEYA RabbitMQ) VE Docker VE Kubernetes"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Bursa'da en az 5 yıl deneyimli kaynakçı veya CNC torna operatörü",
+  "yorum": [
+   "yer: Bursa",
+   "pozisyon: kaynakçı VEYA cnc torna operatörü",
+   "beceri: CNC",
+   "deneyim: en az 5 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Gebze, Kadıköy veya Çorlu'daki depo elemanı ilanları",
+  "yorum": [
+   "yer: Kocaeli VEYA İstanbul VEYA Tekirdağ",
+   "pozisyon: depo elemanı"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Antalya ve Muğla dışında garson ilanları",
+  "yorum": [
+   "hariç yer: Antalya, Muğla",
+   "pozisyon: garson"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "3 yıldan fazla deneyim isteyen, Logo veya Netsis bilen muhasebe uzmanı",
+  "yorum": [
+   "pozisyon: muhasebe uzmanı",
+   "beceri: (Logo VEYA Netsis)",
+   "deneyim: en az 3 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "maaşı en az 50 bin TL olan İzmir'deki satış danışmanı ilanları",
+  "yorum": [
+   "yer: İzmir",
+   "pozisyon: satış danışmanı",
+   "maaş ≥ 50.000 TRY"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "D sınıfı ehliyet, SRC ve psikoteknik belgesi olan otobüs şoförü",
+  "yorum": [
+   "pozisyon: otobüs şoförü",
+   "beceri: D Sınıfı Ehliyet VE SRC Belgesi VE Psikoteknik"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "yeni mezun, İngilizce veya Almanca bilen çağrı merkezi ilanları",
+  "yorum": [
+   "pozisyon: çağrı merkezi",
+   "beceri: (İngilizce VEYA Almanca)",
+   "deneyim: deneyim istemeyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "uzaktan çalışabileceğim sosyal medya uzmanı veya grafik tasarımcı işleri",
+  "yorum": [
+   "yer: uzaktan",
+   "pozisyon: sosyal medya uzmanı VEYA grafik tasarımcı"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "AutoCAD ve SolidWorks bilen makine mühendisi, İstanbul veya Kocaeli",
+  "yorum": [
+   "yer: İstanbul VEYA Kocaeli",
+   "pozisyon: makine mühendisi",
+   "beceri: AutoCAD VE SolidWorks"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "Python Pandas NumPy and SQL data analyst jobs in Amsterdam or remote",
+  "yorum": [
+   "yer: Amsterdam VEYA uzaktan",
+   "pozisyon: data analyst",
+   "beceri: Python VE Pandas VE NumPy VE SQL"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "machine learning engineer with PyTorch or TensorFlow, 4+ years, Paris, London or Zurich",
+  "yorum": [
+   "yer: Paris VEYA London VEYA Zurich",
+   "pozisyon: machine learning engineer",
+   "beceri: (PyTorch VEYA TensorFlow)",
+   "deneyim: en az 4 yıl"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "customer success manager jobs without German, not in Berlin",
+  "yorum": [
+   "hariç yer: Berlin",
+   "pozisyon: customer success manager",
+   "hariç beceri: Almanca"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "product manager or project manager roles, at least 5 years, salary above €90K",
+  "yorum": [
+   "pozisyon: product manager VEYA project manager",
+   "deneyim: en az 5 yıl",
+   "maaş ≥ 90.000 EUR"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "junior QA engineer jobs requiring Selenium or Cypress and Jira, up to 2 years of experience",
+  "yorum": [
+   "pozisyon: junior qa engineer",
+   "beceri: (Selenium VEYA Cypress) VE Jira",
+   "deneyim: en fazla 2 yıl isteyen"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "on-site site reliability engineer in Munich with Linux, Kubernetes and Terraform",
+  "yorum": [
+   "yer: Munich",
+   "uzaktan OLMAYAN",
+   "pozisyon: site reliability engineer",
+   "beceri: Linux VE Kubernetes VE Terraform"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "English jobs for accountants with IFRS and SAP, London",
+  "yorum": [
+   "yer: London",
+   "pozisyon: accountants",
+   "beceri: IFRS VE SAP",
+   "ilan dili: İngilizce"
+  ],
+  "hatalar": []
+ },
+ {
+  "q": "İstanbul'da React Native veya Flutter bilen, 2-4 yıl deneyimli mobil uygulama geliştirici, 70.000 TL üzeri",
+  "yorum": [
+   "yer: İstanbul",
+   "pozisyon: mobil uygulama geliştirici",
+   "beceri: (React Native VEYA Flutter)",
+   "deneyim: 2–4 yıl",
+   "maaş ≥ 70.000 TRY"
+  ],
+  "hatalar": []
+ }
+]

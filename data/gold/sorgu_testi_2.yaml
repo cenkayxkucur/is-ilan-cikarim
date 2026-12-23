@@ -1,0 +1,44 @@
+# Sınama (held-out) seti: ayrıştırıcı birinci sete göre düzeltildikten SONRA, koda bakmadan yazıldı.
+# Anlam kuralları sorgu_testi.yaml ile aynı.
+sorgular:
+  - q: "Excel Word PowerPoint ve Outlook bilen ofis elemanı ilanları"
+    beklenen: {beceri_gruplari: [[Excel], [Word], [PowerPoint], [Outlook]], pozisyonlar: [ofis elemanı]}
+  - q: "React, Angular, Vue.js veya Svelte bilen frontend geliştirici"
+    beklenen: {beceri_gruplari: [[React, Angular, Vue.js, Svelte]], pozisyonlar: [frontend geliştirici]}
+  - q: "Java ve Spring ile Kafka ya da RabbitMQ, Docker ve Kubernetes bilen backend developer"
+    beklenen: {beceri_gruplari: [[Java], [Spring], [Kafka, RabbitMQ], [Docker], [Kubernetes]], pozisyonlar: [backend developer]}
+  - q: "Bursa'da en az 5 yıl deneyimli kaynakçı veya CNC torna operatörü"
+    beklenen: {sehirler: [Bursa], deneyim_min: 5, pozisyonlar: [kaynakçı, cnc torna operatörü], beceri_gruplari: [[CNC]]}
+  - q: "Gebze, Kadıköy veya Çorlu'daki depo elemanı ilanları"
+    beklenen: {sehirler: [Kocaeli, İstanbul, Tekirdağ], pozisyonlar: [depo elemanı]}
+  - q: "Antalya ve Muğla dışında garson ilanları"
+    beklenen: {haric_sehirler: [Antalya, Muğla], pozisyonlar: [garson]}
+  - q: "3 yıldan fazla deneyim isteyen, Logo veya Netsis bilen muhasebe uzmanı"
+    beklenen: {deneyim_min: 3, beceri_gruplari: [[Logo, Netsis]], pozisyonlar: [muhasebe uzmanı]}
+  - q: "maaşı en az 50 bin TL olan İzmir'deki satış danışmanı ilanları"
+    beklenen: {maas_min: 50000, maas_para: TRY, sehirler: [İzmir], pozisyonlar: [satış danışmanı]}
+  - q: "D sınıfı ehliyet, SRC ve psikoteknik belgesi olan otobüs şoförü"
+    beklenen: {beceri_gruplari: [[D Sınıfı Ehliyet], [SRC Belgesi], [Psikoteknik]], pozisyonlar: [otobüs şoförü]}
+  - q: "yeni mezun, İngilizce veya Almanca bilen çağrı merkezi ilanları"
+    beklenen: {deneyim_max: 0, beceri_gruplari: [[İngilizce, Almanca]], pozisyonlar: [çağrı merkezi]}
+  - q: "uzaktan çalışabileceğim sosyal medya uzmanı veya grafik tasarımcı işleri"
+    beklenen: {uzaktan: true, pozisyonlar: [sosyal medya uzmanı, grafik tasarımcı]}
+  - q: "AutoCAD ve SolidWorks bilen makine mühendisi, İstanbul veya Kocaeli"
+    beklenen: {beceri_gruplari: [[AutoCAD], [SolidWorks]], pozisyonlar: [makine mühendisi], sehirler: [İstanbul, Kocaeli]}
+  # ---- İngilizce
+  - q: "Python Pandas NumPy and SQL data analyst jobs in Amsterdam or remote"
+    beklenen: {beceri_gruplari: [[Python], [Pandas], [NumPy], [SQL]], pozisyonlar: [data analyst], sehirler: [Amsterdam], uzaktan: true}
+  - q: "machine learning engineer with PyTorch or TensorFlow, 4+ years, Paris, London or Zurich"
+    beklenen: {pozisyonlar: [machine learning engineer], beceri_gruplari: [[PyTorch, TensorFlow]], deneyim_min: 4, sehirler: [Paris, London, Zurich]}
+  - q: "customer success manager jobs without German, not in Berlin"
+    beklenen: {pozisyonlar: [customer success manager], haric_beceriler: [Almanca], haric_sehirler: [Berlin]}
+  - q: "product manager or project manager roles, at least 5 years, salary above €90K"
+    beklenen: {pozisyonlar: [product manager, project manager], deneyim_min: 5, maas_min: 90000, maas_para: EUR}
+  - q: "junior QA engineer jobs requiring Selenium or Cypress and Jira, up to 2 years of experience"
+    beklenen: {pozisyonlar: [junior qa engineer], beceri_gruplari: [[Selenium, Cypress], [Jira]], deneyim_max: 2}
+  - q: "on-site site reliability engineer in Munich with Linux, Kubernetes and Terraform"
+    beklenen: {uzaktan: false, pozisyonlar: [site reliability engineer], sehirler: [Munich], beceri_gruplari: [[Linux], [Kubernetes], [Terraform]]}
+  - q: "English jobs for accountants with IFRS and SAP, London"
+    beklenen: {ilan_dili: en, pozisyonlar: [accountants], beceri_gruplari: [[IFRS], [SAP]], sehirler: [London]}
+  - q: "İstanbul'da React Native veya Flutter bilen, 2-4 yıl deneyimli mobil uygulama geliştirici, 70.000 TL üzeri"
+    beklenen: {sehirler: [İstanbul], beceri_gruplari: [[React Native, Flutter]], deneyim_min: 2, deneyim_max: 4, pozisyonlar: [mobil uygulama geliştirici], maas_min: 70000, maas_para: TRY}

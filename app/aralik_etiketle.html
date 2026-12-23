@@ -1,0 +1,92 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eğitim verisi etiketleme</title><style>
+:root{--z:#f5f6f8;--k:#fff;--y:#16202c;--i:#5a6675;--c:#d5dbe3;--v:#1f5fbf}
+@media(prefers-color-scheme:dark){:root{--z:#15181c;--k:#1e2329;--y:#e8ecf1;--i:#a0abb8;--c:#363e48;--v:#6ea8fe}}
+*{box-sizing:border-box}body{margin:0;background:var(--z);color:var(--y);font:15px/1.5 "Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--k);border-bottom:1px solid var(--c);padding:8px 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header b{font-size:16px}#cubuk{flex:1;min-width:120px;height:8px;background:var(--c);border-radius:4px;overflow:hidden}#cubuk i{display:block;height:100%;background:#2e9e5b;width:0}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;padding:16px 18px;max-width:1450px;margin:auto}@media(max-width:900px){main{grid-template-columns:1fr}}
+.kutu{background:var(--k);border:1px solid var(--c);border-radius:8px;padding:14px 16px;margin-bottom:14px}
+h1{font-size:20px;margin:0 0 4px}h2{font-size:14px;margin:0 0 8px;color:var(--i);font-weight:600}
+#kart{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 16px}#kart span{color:var(--i);font-size:12.5px;display:block}
+#metin{font-size:16.5px;line-height:2.05;white-space:pre-wrap;overflow-wrap:anywhere;cursor:text}
+#metin mark{color:#111827;border-radius:4px;padding:2px 3px;cursor:pointer}#metin mark.oneri{outline:2px dashed #78838f;outline-offset:-1px}
+button,select{font:inherit;color:var(--y);background:var(--k);border:1px solid var(--c);border-radius:6px;padding:6px 11px;cursor:pointer}
+button:hover{border-color:var(--v)}button:focus-visible,select:focus-visible{outline:2px solid var(--v)}
+button.ana{background:#1f7a45;color:#fff;border-color:#1f7a45;font-weight:600}
+#palet{position:absolute;z-index:9;display:none;gap:5px;flex-wrap:wrap;max-width:440px;background:var(--k);border:1px solid var(--c);border-radius:8px;padding:7px;box-shadow:0 6px 24px #0005}
+#palet button{color:#111827;border:0;padding:5px 9px}#palet .sil{background:#e5e7eb}
+.lej{display:flex;align-items:center;gap:8px;margin:3px 0}.lej i{width:15px;height:15px;border-radius:4px}kbd{border:1px solid var(--c);border-radius:4px;padding:0 6px;font-size:12px}
+li{margin:4px 0}ul{padding-left:18px;margin:6px 0}#durum{color:var(--i);font-size:13px}#hata{color:#d33;font-weight:600}.satir{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+</style></head><body>
+<header><b>Eğitim verisi etiketleme</b><label>Etiketleyen <select id="kisi"><option value="">seçin…</option></select></label>
+<div id="cubuk"><i></i></div><span id="ilerleme"></span><select id="liste" aria-label="İlan" style="max-width:290px"></select><span id="hata" role="alert"></span></header>
+<main><section>
+<div class="kutu"><h1 id="baslik"></h1><div class="satir" style="margin-bottom:10px"><a id="link" target="ilan_sayfasi" rel="noreferrer" style="color:var(--v)">Asıl ilanı sitede aç ↗</a>
+<label><input type="checkbox" id="oto"> her ilanda yan pencerede otomatik aç</label></div>
+<h2>İlan kartı (yalnız bilgi için; buradan etiket verilmez)</h2><div id="kart"></div></div>
+<div class="kutu"><h2>İlan metni: fareyle seçin, türünü verin</h2><div id="metin"></div></div>
+<div class="satir"><button id="geri">← Önceki</button><button class="ana" id="tamam">Tamam ve sonraki (Enter)</button><button id="atla">Atla</button>
+<button id="undo">Geri al (Ctrl+Z)</button><button id="temizle">Tüm etiketleri sil</button><button id="yenile">Önerilere dön</button><button id="egt" title="Mevcut etiketlerinizi silmeden, metindeki eğitim, bölüm, aday şartı ve süresiz deneyim ifadelerini öneri olarak ekler">+ Yeni sınıf önerileri</button><span id="durum"></span></div>
+</section><aside><div class="kutu"><h2>Etiket türleri</h2><div id="lejant"></div></div>
+<div class="kutu"><h2>Nasıl yapılır?</h2><ul>
+<li>Kesik çizgili etiketler sistemin <b>önerisidir ve hatalı olabilir</b>: yanlışları silin, <b>eksikleri ekleyin</b>.</li>
+<li>Etikete tıklayınca türünü değiştirebilir ya da silebilirsiniz.</li>
+<li>Yalnız <b>metinde yazanı</b> etiketleyin. Şehir yalnız kartta varsa etiket yoktur.</li></ul></div>
+<div class="kutu"><h2>Kısa kurallar</h2><ul>
+<li><b>Pozisyon:</b> aranan unvan; "acil, aranıyor, bay/bayan" hariç. Metinde tekrar geçerse onu da işaretleyin.</li>
+<li><b>Şehir:</b> işin yapılacağı il, ilçe ya da semt; "uzaktan çalışma" ve "Ankara'da ikamet eden" de buraya. Şirket merkezi ve teslimat yeri hariç.</li>
+<li><b>Deneyim:</b> yalnız süre, ör. "2 yıl", "iki yıl". "Tercihen / tercih edilir" ise <b>tercih</b>. Süre yoksa 9'u kullanın. Şirketin yaşı ve eğitim süresi ("4 yıllık lisans") hariç.</li>
+<li><b>Beceri:</b> program, araç, meslek bilgisi, dil, belge, ehliyet. Her beceri ayrı. "Güler yüzlü, takım çalışması" hariç.</li>
+<li><b>Maaş:</b> tutar ya da aralık, ör. "35.000 - 40.000 TL". Prim, yemek ve yol hariç.</li>
+<li><b>Eğitim:</b> istenen seviye, ör. "lise mezunu", "ön lisans", "4 yıllık lisans mezunu", "Üniversitelerin". İki seviye varsa ayrı ayrı. Bölüm adı 0'a girer; kurs ve sertifika beceridir.</li>
+<li><b>Bölüm:</b> istenen mezuniyet alanı, her biri ayrı: "İşletme", "İktisat", "İnşaat mühendisliği". "İlgili bölümler" ve şirketin kendi bölümü hariç.</li>
+<li><b>Deneyim (süresiz):</b> yıl belirtilmeyen deneyim koşulu: "saha satışında deneyimli", "deneyim şartı aranmaz". İçinde beceri adı varsa ("Genel muhasebe konusunda deneyimli") beceriyi işaretlemeniz yeterli.</li>
+<li><b>Aday şartı:</b> askerlik, seyahat, ulaşım, vardiya / esnek saate uyum, sağlık / sabıka, sigara, engelli kontenjanı, <b>cinsiyet</b> ("bayan") ve <b>yaş</b> ("25-35 yaş arası"). "Bay / Bayan" kısıt değildir. İfadeyi kısa alın: "askerlik hizmetini tamamlamış", "seyahat engeli olmayan". Servis, yemek ve yol ücreti hariç; "Ankara'da ikamet eden" şehirdir.</li></ul></div></aside></main>
+<div id="palet" role="toolbar" aria-label="Etiket türü"></div>
+<script>
+const TUR=[["pozisyon","Pozisyon","#93c5fd"],["sehir","Şehir","#86efac"],["deneyim_istenen","Deneyim (istenen)","#fcd34d"],["deneyim_tercih","Deneyim (tercih)","#fdba74"],["beceri","Beceri","#d8b4fe"],["maas","Maaş","#fda4af"],["egitim","Eğitim","#5eead4"],["sart","Aday şartı","#bef264"],["tecrube","Deneyim (süresiz)","#e7c08a"],["bolum","Bölüm","#a5d8ff"]];
+const RENK=Object.fromEntries(TUR.map(t=>[t[0],t[2]])),$=i=>document.getElementById(i);
+let V=[],E={},kisi="",n=0,A=[],G=[],secim=null,bas=0,kuyruk=Promise.resolve();
+const kopya=a=>a.map(x=>({...x})),harf=c=>c!==undefined&&/[\p{L}\p{N}]/u.test(c);
+function el(t,m,p={}){const e=document.createElement(t);e.textContent=m;Object.assign(e,p);return e}
+TUR.forEach((t,k)=>{const d=el("div","",{className:"lej"}),i=el("i","");i.style.background=t[2];d.append(i,el("kbd",(k+1)%10),el("span",t[1]));$("lejant").append(d)});
+function ciz(){const m=V[n].metin,s=new Set(V[n].satir.filter(i=>m[i-1]!=="\n")),kok=$("metin");kok.textContent="";
+ const yaz=(p,b,e)=>{let y=b;for(let i=b;i<=e;i++)if(i===e||(i>b&&s.has(i))){const x=el("span",m.slice(y,i));x.dataset.b=y;p.append(x);if(i<e)p.append(el("br",""));y=i}};
+ let c=0;A.sort((x,y)=>x.bas-y.bas).forEach((a,k)=>{yaz(kok,c,a.bas);const q=el("mark","",{className:a.kaynak==="oneri"?"oneri":"",title:TUR.find(t=>t[0]===a.tur)[1]});q.style.background=RENK[a.tur];yaz(q,a.bas,a.son);
+ q.onclick=ev=>{if(getSelection().isCollapsed){ev.stopPropagation();secim={bas:a.bas,son:a.son,k};palet(q.getBoundingClientRect(),true)}};kok.append(q);c=a.son});yaz(kok,c,m.length)}
+function ofset(d,o){if(d.nodeType===3){const p=d.parentElement;return p&&p.dataset.b!==undefined?+p.dataset.b+o:null}
+ const c=d.childNodes[o];if(c){const x=c.nodeType===1?(c.dataset.b!==undefined?c:c.querySelector("[data-b]")):null;if(x)return +x.dataset.b}
+ const l=d.querySelectorAll?[...d.querySelectorAll("[data-b]")]:[];const z=l[l.length-1];return z?+z.dataset.b+z.textContent.length:null}
+function palet(r,var_){const p=$("palet");p.textContent="";TUR.forEach((t,k)=>{const b=el("button",(k+1)%10+" "+t[1],{onclick:()=>ver(t[0])});b.style.background=t[2];p.append(b)});
+ if(var_)p.append(el("button","Sil (Del)",{className:"sil",onclick:sil}));p.style.display="flex";const g=p.getBoundingClientRect();
+ p.style.left=Math.max(8,Math.min(r.left,innerWidth-g.width-12))+scrollX+"px";p.style.top=(r.bottom+g.height+14>innerHeight?r.top-g.height-8:r.bottom+8)+scrollY+"px"}
+function kapat(){$("palet").style.display="none";secim=null}
+document.addEventListener("mouseup",ev=>{if($("palet").contains(ev.target))return;const s=getSelection();if(!s.rangeCount||s.isCollapsed){if(!ev.target.closest||!ev.target.closest("mark"))kapat();return}
+ const r=s.getRangeAt(0);if(!$("metin").contains(r.commonAncestorContainer))return;const m=V[n].metin;let b=ofset(r.startContainer,r.startOffset),e=ofset(r.endContainer,r.endOffset);if(b===null||e===null)return;
+ while(b<e&&/[\s,.;:()]/.test(m[b]))b++;while(e>b&&/[\s,;:(]/.test(m[e-1]))e--;if(b>=e)return kapat();
+ while(harf(m[b])&&harf(m[b-1]))b--;while(harf(m[e-1])&&harf(m[e]))e++;const ek=m.slice(b,e).match(/^(.*[\p{L}\p{N}])['’]\p{L}+$/su);if(ek)e=b+ek[1].length;secim={bas:b,son:e,k:null};palet(r.getBoundingClientRect(),false)});
+function ver(t){if(!secim)return;G.push(kopya(A));A=A.filter(a=>a.son<=secim.bas||a.bas>=secim.son);A.push({bas:secim.bas,son:secim.son,tur:t,kaynak:"elle"});getSelection().removeAllRanges();kapat();ciz();kaydet("taslak")}
+function sil(){if(!secim||secim.k===null)return;G.push(kopya(A));A=A.filter(a=>!(a.bas===secim.bas&&a.son===secim.son));kapat();ciz();kaydet("taslak")}
+function geriAl(){if(G.length){A=G.pop();kapat();ciz();kaydet("taslak")}}
+function kaydet(durum){const id=V[n].id,k=kisi,g={id,durum,araliklar:kopya(A),sure_sn:(E[id]?.sure_sn||0)+Math.min((Date.now()-bas)/1000,300)};bas=Date.now();E[id]=g;
+ kuyruk=kuyruk.then(async()=>{const r=await fetch("/etiket/"+k,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(g)});if(!r.ok)throw Error((await r.json()).hata);$("hata").textContent="";$("durum").textContent="Kaydedildi "+new Date().toLocaleTimeString("tr")}).catch(e=>{$("hata").textContent="KAYDEDİLEMEDİ: "+e.message+". Sunucu açık mı?"});ilerle();return kuyruk}
+function ilerle(){const t=V.filter(i=>E[i.id]?.durum==="tamam").length;$("ilerleme").textContent=`${t} / ${V.length} tamam`;$("cubuk").firstChild.style.width=100*t/V.length+"%";
+ [...$("liste").options].forEach((o,k)=>{const d=E[V[k].id]?.durum;o.textContent=`${k+1}. ${d==="tamam"?"✓":d==="atla"?"–":d?"…":"○"} ${V[k].baslik.slice(0,40)}`});$("liste").value=n}
+function git(k,oto=true){if(k<0||k>=V.length)return;n=k;kapat();G=[];bas=Date.now();const i=V[n],o=E[i.id];A=kopya(o?o.araliklar:i.oneri);$("baslik").textContent=`${n+1}. ${i.baslik}`;$("link").href=i.url;
+ const kt=$("kart");kt.textContent="";i.kart.forEach(([a,b])=>{const d=el("div","");d.append(el("span",a),el("b",b));kt.append(d)});i.kart_bos.forEach(a=>{const d=el("div","");d.append(el("span",a),document.createTextNode("ilanda belirtilmemiş"));kt.append(d)});
+ $("durum").textContent=o?({tamam:"Tamamlandı",atla:"Atlandı",taslak:"Taslak"})[o.durum]:"Yeni ilan";ciz();ilerle();scrollTo(0,0);if(oto&&$("oto").checked)window.open(i.url,"ilan_sayfasi","width=900,height=900,left="+(screen.availWidth-900))}
+function bitir(d){if(!kisi)return;kaydet(d);let k=V.findIndex((i,j)=>j>n&&!["tamam","atla"].includes(E[i.id]?.durum));if(k<0)k=V.findIndex(i=>!["tamam","atla"].includes(E[i.id]?.durum));if(k<0)$("durum").textContent="Bütün ilanlar bitti 🎉";else git(k)}
+document.addEventListener("keydown",e=>{if(!kisi||e.target.tagName==="SELECT")return;if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"){e.preventDefault();return geriAl()}if(e.ctrlKey||e.altKey||e.metaKey)return;
+ if(secim&&/^[0-9]$/.test(e.key)){e.preventDefault();ver(TUR[(+e.key+9)%10][0])}else if(secim&&(e.key==="Delete"||e.key==="Backspace")){e.preventDefault();sil()}else if(e.key==="Escape")kapat();
+ else if(e.key==="Enter"&&!["BUTTON","A","INPUT"].includes(e.target.tagName)){e.preventDefault();bitir("tamam")}});
+$("tamam").onclick=()=>bitir("tamam");$("atla").onclick=()=>bitir("atla");$("geri").onclick=()=>git(n-1);$("undo").onclick=geriAl;
+$("temizle").onclick=()=>{G.push(kopya(A));A=[];kapat();ciz();kaydet("taslak")};$("yenile").onclick=()=>{G.push(kopya(A));A=kopya(V[n].oneri);kapat();ciz();kaydet("taslak")};
+$("egt").onclick=()=>{const y=V[n].oneri.filter(o=>["egitim","sart","bolum","tecrube"].includes(o.tur)&&A.every(a=>a.son<=o.bas||a.bas>=o.son));if(!y.length){$("durum").textContent="Eklenecek yeni öneri yok";return}G.push(kopya(A));A.push(...kopya(y));kapat();ciz();kaydet("taslak")};
+$("liste").onchange=e=>git(+e.target.value);$("oto").onchange=()=>{if($("oto").checked)window.open(V[n].url,"ilan_sayfasi","width=900,height=900,left="+(screen.availWidth-900))};
+async function sec(k){await kuyruk;kisi=k;document.querySelector("main").inert=!k;document.querySelector("main").style.opacity=k?1:.45;E=k?await(await fetch("/etiket/"+k)).json():{};if(k)try{localStorage.kisi=k}catch{}
+ const i=V.findIndex(x=>!["tamam","atla"].includes(E[x.id]?.durum));git(Math.max(i,0),false);if(!k)$("durum").textContent="Başlamak için yukarıdan adınızı seçin"}
+$("kisi").onchange=e=>sec(e.target.value);
+(async()=>{const d=await(await fetch("/veri")).json();V=d.ilanlar;Object.entries(d.kisiler).forEach(([k,a])=>$("kisi").append(el("option",a,{value:k})));V.forEach((i,k)=>$("liste").append(el("option","",{value:k})));
+ let k="";try{k=localStorage.kisi||""}catch{}$("kisi").value=k;await sec($("kisi").value)})();
+</script></body></html>

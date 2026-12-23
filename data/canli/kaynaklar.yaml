@@ -1,0 +1,88 @@
+# Canlı ilan kaynakları. Her kaynağın kullanım şartı 'sart' alanında özetlenmiştir; arayüz her ilanda
+# kaynak adını ve ilanın TAM bağlantısını gösterir (atıf şartı). 'kalici: false' olan kaynakların ilanları
+# en çok 'gecici_saat' saat tutulur, sonra günlük denetimde silinir.
+# 'en_az_aralik_dk': aynı sorgu için kaynağa tekrar gidilmeden önce önbellekten dönülecek süre.
+kaynaklar:
+  isbul:
+    ad: isbul.net
+    tur: api
+    etkin: true
+    kalici: false          # kullanım koşulları md. 6: bir defaya özgü kopya -> canlı ilanlar geçici
+    gecici_saat: 24
+    en_az_aralik_dk: 60
+    sart: "Agent API yapay zekâ araçları için yayımlanmış; başvuru öncesi is_open kontrol edilmeli."
+  arbeitnow:
+    ad: arbeitnow.com
+    tur: api
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 60
+    sart: "Ücretsiz herkese açık API; kötüye kullanılmamalı, siteye bağlantı rica edilir; ticari kullanım ücretli."
+  remotive:
+    ad: remotive.com
+    tur: api
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 360   # günde ~4 isteği aşmamak için
+    sart: "Remotive kaynak olarak anılmalı ve ilanın Remotive URL'sine bağlantı verilmeli; ilanlar 24 saat gecikmeli."
+  remoteok:
+    ad: remoteok.com
+    tur: api
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 120
+    sart: "Remote OK kaynak olarak anılmalı ve ilan URL'sine (nofollow olmadan) bağlantı verilmeli; logo kullanılmaz."
+  jobicy:
+    ad: jobicy.com
+    tur: api
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 60
+    sart: "Jobicy açıkça kaynak gösterilmeli; başvuru düğmeleri ilanın orijinal URL'sine gitmeli."
+  himalayas:
+    ad: himalayas.app
+    tur: api
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 60
+    sart: "applicationLink değiştirilmeden kullanılmalı, Himalayas kaynağı görünür olmalı, süresi dolan ilan kaldırılmalı, başka iş sitelerine aktarılmamalı."
+  ats:
+    ad: Şirket kariyer sayfaları (Greenhouse / Lever / Ashby / SmartRecruiters)
+    tur: ats
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 360
+    sart: "Şirketlerin kariyer sayfalarını beslemek için yayımladığı herkese açık iş panosu uçları; başvuru şirket sayfasında."
+    sirketler:            # (altyapı, pano kimliği) — yalnız doğrulanmış panolar; yenisi eklenebilir
+      - [greenhouse, dreamgames]
+      - [lever, palantir]
+      - [ashby, openai]
+      - [smartrecruiters, BoschGroup]
+  rss:
+    ad: RSS akışları
+    tur: rss
+    etkin: true
+    kalici: true
+    en_az_aralik_dk: 120
+    sart: "Yayıncının RSS akışı; kaynak ve bağlantı gösterilir."
+    akislar:
+      - [jobicy.com, "https://jobicy.com/feed/job_feed"]
+  adzuna:
+    ad: adzuna
+    tur: anahtarli
+    etkin: true            # ADZUNA_APP_ID ve ADZUNA_APP_KEY (.env) yoksa atlanır
+    kalici: true
+    en_az_aralik_dk: 60
+    ulkeler: [gb, de, nl]  # Adzuna Türkiye'yi kapsamaz
+    sart: "developer.adzuna.com'dan ücretsiz anahtar; Adzuna kaynak olarak gösterilir, redirect_url kullanılır."
+  jooble:
+    ad: jooble.org
+    tur: anahtarli
+    etkin: true            # JOOBLE_KEY (.env) yoksa atlanır
+    kalici: true
+    en_az_aralik_dk: 180   # aynı sorgu 3 saat önbellekten döner
+    gunluk_sinir: 90       # Jooble sınırı 100/gün; 10 istek pay bırakılır
+    alan_adlari: [tr.jooble.org]   # Türkiye; başka ülke eklemek her sorguda ek istek harcar
+    sart: "jooble.org/api/about üzerinden ücretsiz anahtar; ilan bağlantısı Jooble yönlendirmesidir."
+# Kullanılmayanlar (kullanım şartı nedeniyle): LinkedIn, Indeed, Upwork, Fiverr, kariyer.net (kazıma yasağı /
+# bot koruması); We Work Remotely (API şartları 'iş arama hizmeti' kurmayı yasaklıyor).

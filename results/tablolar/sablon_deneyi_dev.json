@@ -1,0 +1,183 @@
+{
+ "deneyim": [
+  {
+   "seviye": "L1",
+   "uzunluk": 1,
+   "aciklama": "sayı + yıl/sene/ay (kısıt yok)",
+   "eslesme": 50,
+   "kapsanan_ilan": 45,
+   "kapsama_orani": 0.225,
+   "P": 0.625,
+   "R": 1.0,
+   "F1": 0.7692307692307693,
+   "TP": 5,
+   "FP": 3,
+   "FN": 0,
+   "ornek_fp": [
+    "lerin Sosyal Hizmetler bölümünden mezun 4 yıllık LİSANS eğitimi almış, Tercihen alanında",
+    "re; Şirketlerin ve mükelleflerin aylık, üç aylık ve yıllık beyannamelerinin (KDV, Muhtas",
+    "i Teknik Personeli  Şirket / İş Tanımı: 30 yıllık, tam yetkili bir Anadolu Sigorta acente"
+   ]
+  },
+  {
+   "seviye": "L2",
+   "uzunluk": 2,
+   "aciklama": "aynı cümlede SONRA deneyim/tecrübe sözcüğü",
+   "eslesme": 32,
+   "kapsanan_ilan": 31,
+   "kapsama_orani": 0.155,
+   "P": 0.8333333333333334,
+   "R": 1.0,
+   "F1": 0.9090909090909091,
+   "TP": 5,
+   "FP": 1,
+   "FN": 0,
+   "ornek_fp": [
+    "lerin Sosyal Hizmetler bölümünden mezun 4 yıllık LİSANS eğitimi almış, Tercihen alanında"
+   ]
+  },
+  {
+   "seviye": "L3",
+   "uzunluk": 3,
+   "aciklama": "hemen sonraki 0-3 sözcük içinde deneyim/tecrübe",
+   "eslesme": 29,
+   "kapsanan_ilan": 29,
+   "kapsama_orani": 0.145,
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "TP": 5,
+   "FP": 0,
+   "FN": 0,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "L4",
+   "uzunluk": 4,
+   "aciklama": "L3 + öncül niceleyici (en az / minimum)",
+   "eslesme": 25,
+   "kapsanan_ilan": 25,
+   "kapsama_orani": 0.125,
+   "P": 1.0,
+   "R": 0.8,
+   "F1": 0.888888888888889,
+   "TP": 4,
+   "FP": 0,
+   "FN": 1,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "KASKAD L4→L1",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 0.7142857142857143,
+   "R": 1.0,
+   "F1": 0.8333333333333333,
+   "TP": 5,
+   "FP": 2,
+   "FN": 0
+  },
+  {
+   "seviye": "KASKAD L4→L2",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "TP": 5,
+   "FP": 0,
+   "FN": 0
+  }
+ ],
+ "sehir": [
+  {
+   "seviye": "S1",
+   "uzunluk": 1,
+   "aciklama": "sözlük adı, büyük/küçük harf duyarsız, her ek",
+   "eslesme": 215,
+   "kapsanan_ilan": 91,
+   "kapsama_orani": 0.455,
+   "P": 0.8333333333333334,
+   "R": 1.0,
+   "F1": 0.9090909090909091,
+   "TP": 10,
+   "FP": 2,
+   "FN": 0,
+   "ornek_fp": [
+    " •⁠ ⁠-MAAŞ •⁠ ⁠SGK •⁠ ⁠Yemek imkânı •⁠ ⁠Konaklama imkânı •⁠ ⁠Fazla mesai ve prim imkâ",
+    "emek + Haftalık İzin • Lojman İmkanı ve Konaklama Desteği (şehir dışından gelecek ada"
+   ]
+  },
+  {
+   "seviye": "S2",
+   "uzunluk": 2,
+   "aciklama": "büyük harfle yazılmış ad + yalnız geçerli hal ekleri",
+   "eslesme": 214,
+   "kapsanan_ilan": 88,
+   "kapsama_orani": 0.44,
+   "P": 1.0,
+   "R": 0.9,
+   "F1": 0.9473684210526316,
+   "TP": 9,
+   "FP": 0,
+   "FN": 1,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "S3",
+   "uzunluk": 3,
+   "aciklama": "S2 + belirsiz adlarda bağlam şartı + kişi/adres istisnası + 'Konum:' öncül şablonu",
+   "eslesme": 236,
+   "kapsanan_ilan": 87,
+   "kapsama_orani": 0.435,
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "TP": 10,
+   "FP": 0,
+   "FN": 0,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "S4",
+   "uzunluk": 4,
+   "aciklama": "S3 + her adda konum bağlamı (bulunma eki ya da ofis/şube/bölge...)",
+   "eslesme": 187,
+   "kapsanan_ilan": 78,
+   "kapsama_orani": 0.39,
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "TP": 10,
+   "FP": 0,
+   "FN": 0,
+   "ornek_fp": []
+  },
+  {
+   "seviye": "KASKAD S4→S1",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 0.9090909090909091,
+   "R": 1.0,
+   "F1": 0.9523809523809523,
+   "TP": 10,
+   "FP": 1,
+   "FN": 0
+  },
+  {
+   "seviye": "KASKAD S4→S2",
+   "kaskad": true,
+   "uzunluk": null,
+   "aciklama": "güvenilirden üretkene geri düşme",
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "TP": 10,
+   "FP": 0,
+   "FN": 0
+  }
+ ]
+}

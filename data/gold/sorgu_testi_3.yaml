@@ -1,0 +1,26 @@
+# Son sınama seti: ikinci düzeltmeden SONRA yazıldı, yalnız bir kez çalıştırıldı (rapordaki bağımsız ölçüm).
+sorgular:
+  - q: "izmir ya da manisa'da forklift ehliyeti olan depo sorumlusu"
+    beklenen: {sehirler: [İzmir, Manisa], beceri_gruplari: [[Forklift]], pozisyonlar: [depo sorumlusu]}
+  - q: "HTML, CSS, JavaScript, TypeScript, React ve Next.js bilen web developer ilanları"
+    beklenen: {beceri_gruplari: [[HTML], [CSS], [JavaScript], [TypeScript], [React], [Next.js]], pozisyonlar: [web developer]}
+  - q: "Photoshop & Illustrator & Figma bilen tasarımcı; uzaktan veya Ankara"
+    beklenen: {beceri_gruplari: [[Photoshop], [Illustrator], [Figma]], pozisyonlar: [tasarımcı], uzaktan: true, sehirler: [Ankara]}
+  - q: "en az 1 yıl deneyimli, MS Office bilen, İstanbul Anadolu yakasında sekreter"
+    beklenen: {deneyim_min: 1, beceri_gruplari: [[MS Office]], sehirler: [İstanbul], pozisyonlar: [sekreter]}
+  - q: "Ankara hariç her yerde, SAP veya Logo bilen muhasebe müdürü, maaşı 80 bin TL üzeri"
+    beklenen: {haric_sehirler: [Ankara], beceri_gruplari: [[SAP, Logo]], pozisyonlar: [muhasebe müdürü], maas_min: 80000, maas_para: TRY}
+  - q: "deneyimsiz çalışabileceğim kasiyer, garson ya da barista işleri"
+    beklenen: {deneyim_max: 0, pozisyonlar: [kasiyer, garson, barista]}
+  - q: "Go or Rust backend engineer, remote, 5+ years, salary over $150,000"
+    beklenen: {beceri_gruplari: [[Go, Rust]], pozisyonlar: [backend engineer], uzaktan: true, deneyim_min: 5, maas_min: 150000, maas_para: USD}
+  - q: "nurse or caregiver jobs in Dublin, no experience required"
+    beklenen: {pozisyonlar: [nurse, caregiver], sehirler: [Dublin], deneyim_max: 0}
+  - q: "business development or account executive roles in Paris and Madrid, French and Spanish required"
+    beklenen: {pozisyonlar: [business development, account executive], sehirler: [Paris, Madrid], beceri_gruplari: [[Fransızca], [İspanyolca]]}
+  - q: "security analyst jobs excluding London, with SIEM or Splunk, 2 to 5 years"
+    beklenen: {pozisyonlar: [security analyst], haric_sehirler: [London], deneyim_min: 2, deneyim_max: 5}
+  - q: "Kotlin veya Swift ile mobil geliştirici, en fazla 3 yıl deneyim, İstanbul"
+    beklenen: {beceri_gruplari: [[Kotlin, Swift]], pozisyonlar: [mobil geliştirici], deneyim_max: 3, sehirler: [İstanbul]}
+  - q: "AWS, Azure veya GCP ile Terraform bilen DevOps mühendisi, Berlin ya da uzaktan, 4 yıl ve üzeri"
+    beklenen: {beceri_gruplari: [[AWS, Azure, GCP], [Terraform]], pozisyonlar: [devops mühendisi], sehirler: [Berlin], uzaktan: true, deneyim_min: 4}

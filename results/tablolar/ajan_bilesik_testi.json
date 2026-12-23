@@ -1,0 +1,123 @@
+[
+ {
+  "soru": "Ankara veya İzmir'de Excel bilen, en fazla 2 yıl deneyim isteyen muhasebe ilanlarını listeler misin?",
+  "araclar": [
+   "sorgu_ile_ara"
+  ],
+  "ilk_arac": "sorgu_ile_ara",
+  "arguman": {
+   "sorgu": "Ankara veya İzmir'de Excel bilen, en fazla 2 yıl deneyim isteyen muhasebe ilanlarını listeler misin?",
+   "guncel": false
+  },
+  "yorum_ayni": true,
+  "toplam": 3,
+  "kaynak": [
+   "isbul_100677",
+   "isbul_102224",
+   "isbul_102496"
+  ],
+  "uydurma": [],
+  "sure": 29.5,
+  "yanit": "3 ilan bulundu.\n\n[isbul_102224] Ön Muhasebe Elemanı — SYMİRA GIDA SAN TİC LTD.ŞTİ. · Ankara · deneyim bilgisi yok · maaş bilgisi yok · öne çıkan beceriler · Excel, Ön Muhasebe · [ilana git](https://www.isbul.net/is-ilani/symira-gida-san-tic-on-muhasebe-elemani-102224) (kaynak)  \n[isbul_100677] Ön Muhasebe (Masraf-Tahsilat Giriş-Evrak Kontrol) Personeli — PRAV HUKUK BÜROSU · Ankara · deneyim bilgisi yok · maaş bilgisi yok · öne çıkan beceriler · Excel, Ön Muhasebe · [ilana git](https://www.isbul.net/is-ilani/prav-hukuk-on-muhasebe-masraf-tahsilat-giris-evrak-kontrol-personeli-100677) (kaynak)  \n[isbul_102496] Muhasebe Personel Alımı — IMX MAKİNA SAN.VE DIŞ TİC LTD ŞTİ · Ankara · deneyim bilgisi yok · maaş bilgisi yok · öne çıkan beceriler · Excel, Luca, MS Office, e-Fatura · [ilana git](https://www.isbul.net/is-ilani/imx-makina-muhasebe-personel-alimi-102496) (kaynak)"
+ },
+ {
+  "soru": "C sınıfı ehliyet ve SRC isteyen, İstanbul hariç şoför ilanları var mı?",
+  "araclar": [
+   "sorgu_ile_ara"
+  ],
+  "ilk_arac": "sorgu_ile_ara",
+  "arguman": {
+   "sorgu": "C sınıfı ehliyet ve SRC isteyen, İstanbul hariç şoför ilanları",
+   "guncel": false
+  },
+  "yorum_ayni": true,
+  "toplam": 0,
+  "kaynak": [],
+  "uydurma": [],
+  "sure": 6.7,
+  "yanit": "uyan ilan bulunamadı"
+ },
+ {
+  "soru": "Find remote Python or Go backend jobs with at least 3 years of experience.",
+  "araclar": [
+   "sorgu_ile_ara"
+  ],
+  "ilk_arac": "sorgu_ile_ara",
+  "arguman": {
+   "sorgu": "remote Python or Go backend jobs with at least 3 years of experience",
+   "guncel": true
+  },
+  "yorum_ayni": true,
+  "toplam": 7,
+  "kaynak": [
+   "himalayas_9a315f7ec6",
+   "jobicy_163548",
+   "remoteok_1139237",
+   "remoteok_1139276",
+   "remoteok_1139298"
+  ],
+  "uydurma": [],
+  "sure": 34.6,
+  "yanit": "7 ilan bulundu.  \n\n[jobicy_163548] Senior Back End Engineer — Horizon3.ai · San Francisco, UZAKTAN · deneyim: 7 yıl · maaş: 170,000-235,000 USD · öne çıkan beceriler: AWS, Agile/Scrum, Azure, C++, Docker, GCP, Go, GraphQL, Java, Kubernetes, PostgreSQL, Python, SQL, Scala, TypeScript, attention to detail, effective communication, etl, excellent analytical and proble · [ilana git](https://jobicy.com/jobs/163548-senior-back-end-engineer-2) (kaynak)  \n\n[himalayas_9a315f7ec6] Senior Python Developer — ITHR Technologies Consulting LLC · UZAKTAN · deneyim: 5 yıl · maaş: boş · öne çıkan beceriler: AWS, Flask, GCP, MongoDB, MySQL, Python, cloudwatch, dynamodb, excellent problem-solving skills, lambda, s3, sns, splunk, sqs, ıam · [ilana git](https://himalayas.app/companies/ithr-technologies-consulting-llc/jobs/senior-python-developer-9627617409?utm_source=api) (kaynak)  \n\n[remoteok_1139237] Full Stack Engineer III - Infrastructure team (Remote) — CrowdStrike · New York, San Francisco, Seattle, UZAKTAN · deneyim: 5 yıl · maaş: 120,000-195,000 USD · öne çıkan beceriler: CI/CD, Docker, Go, Grafana, Helm, JavaScript, Kubernetes, Linux, Prometheus, SOC 2, Terraform, TypeScript, Word, Yapay Zeka, alertmanager, argo cd, argo workflows, debian, excellent verbal and written · [ilana git](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237) (kaynak)  \n\n[remoteok_1139276] Software Engineer III - AI SDLC Engineer (Remote) — CrowdStrike · UZAKTAN · deneyim: 5 yıl · maaş: 120,000-185,000 USD · öne çıkan beceriler: Go, Kubernetes, LLM, Python, Word, Yapay Zeka, benchmark suites, dashboards, great place to work certifiedâ, usage insights · [ilana git](https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276) (kaynak)  \n\n[remoteok_1139298] Backend Engineer III, User Safety — Reddit · Chicago, Los Angeles, New York, San Francisco, UZAKTAN · deneyim: 5 yıl · maaş: boş · öne çıkan beceriler: Go, Makine Öğ"
+ },
+ {
+  "soru": "Kubernetes, Docker and Terraform devops engineer jobs with salary over $120k?",
+  "araclar": [
+   "sorgu_ile_ara"
+  ],
+  "ilk_arac": "sorgu_ile_ara",
+  "arguman": {
+   "sorgu": "Kubernetes, Docker and Terraform devops engineer jobs with salary over $120k",
+   "guncel": true
+  },
+  "yorum_ayni": true,
+  "toplam": 1,
+  "kaynak": [
+   "remoteok_1139237"
+  ],
+  "uydurma": [],
+  "sure": 11.7,
+  "yanit": "1 ilan bulundu.\n\n[remoteok_1139237] Full Stack Engineer III - Infrastructure team (Remote) — CrowdStrike · New York, San Francisco, Seattle, UZAKTAN · deneyim: 5 yıl+ · maaş: 120,000-195,000 USD · öne çıkan beceriler: CI/CD, Docker, Go, Grafana, Helm, JavaScript, Kubernetes, Linux, Prometheus, SOC 2, Terraform, TypeScript, Word, Yapay Zeka, alertmanager, argo cd, argo workflows, debian, excellent verbal and written · [ilana git](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237) (kaynak)"
+ },
+ {
+  "soru": "Uzaktan olmayan, garson veya aşçı ilanlarından maaşı yazanlar hangileri?",
+  "araclar": [
+   "sorgu_ile_ara"
+  ],
+  "ilk_arac": "sorgu_ile_ara",
+  "arguman": {
+   "sorgu": "uzaktan olmayan, garson veya aşçı ilanlarından maaşı yazanlar",
+   "guncel": false
+  },
+  "yorum_ayni": true,
+  "toplam": 1,
+  "kaynak": [
+   "isbul_102488"
+  ],
+  "uydurma": [],
+  "sure": 9.7,
+  "yanit": "1 ilan bulundu.\n\n[isbul_102488] Gemilere Garson ve Komiler — INAN AĞTAŞ -DOĞU DENİZCİLİK · deneyim bilgisi yok · 2,000-3,000 TRY · C · [ilana git](https://www.isbul.net/is-ilani/dogu-denizcilik-gemilere-garson-ve-komiler-102488) (kaynak)"
+ },
+ {
+  "soru": "Show me entry level marketing or content writer jobs that require English.",
+  "araclar": [
+   "sorgu_ile_ara"
+  ],
+  "ilk_arac": "sorgu_ile_ara",
+  "arguman": {
+   "sorgu": "entry level marketing or content writer jobs that require English"
+  },
+  "yorum_ayni": true,
+  "toplam": 5,
+  "kaynak": [
+   "arbeitnow_170200",
+   "arbeitnow_258879",
+   "arbeitnow_440954",
+   "arbeitnow_443765",
+   "remotive_2091177"
+  ],
+  "uydurma": [],
+  "sure": 28.3,
+  "yanit": "5 ilan bulundu.\n\n[arbeitnow_170200] Trade Marketing & Data Intern (F/H) — Withings · Boston · deneyim istenmiyor · maaş bilinmiyor · Excel, Figma, Fransızca, Power BI, Python, SQL, Spring, Tableau, Yapay Zeka, criteo, looker studio, valiuz, İngilizce · [ilana git](https://www.arbeitnow.fr/jobs/companies/withings/trade-marketing-data-intern-f-h-issy-les-moulineaux-170200) (kaynak)  \n[arbeitnow_258879] Growth Director (German-speaking) — Stratos · London · deneyim istenmiyor · 100,000-120,000 GBP · Almanca, HubSpot, Yapay Zeka, linkedın sales navigator, İngilizce · [ilana git](https://www.arbeitnow.co.uk/jobs/companies/stratos/growth-director-german-speaking-london-258879) (kaynak)  \n[arbeitnow_440954] UK Growth Lead (12-Month Fixed-Term Maternity Cover) – Countingup (d/f/m) — Taxfix · London · deneyim istenmiyor · maaş bilinmiyor · Google Analytics, Yapay Zeka, appsflyer, skadnetwork, İngilizce · [ilana git](https://www.arbeitnow.co.uk/jobs/companies/taxfix/uk-growth-lead-12-month-fixed-term-maternity-cover-countingup-london-440954) (kaynak)  \n[arbeitnow_443765] Creative Technologist — Lovable · Boston, London, New York, San Francisco, Stockholm · deneyim istenmiyor · maaş bilinmiyor · AWS, GCP, Git, Go, Grafana, LLM, React, Rust, Slack, Tailwind, Terraform, Yapay Zeka, Zendesk, cms, design sensibility, design tools, lovable, otel, solid engineering fundamentals, İngilizce · [ilana git](https://www.arbeitnow.co.uk/jobs/companies/lovable/creative-technologist-london-443765) (kaynak)  \n[remotive_2091177] Content Reviewer - United States — TELUS Digital · UZAKTAN · deneyim istenmiyor · 233-233 USD · Yapay Zeka, gmail, İngilizce · [ilana git](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177) (kaynak)"
+ }
+]

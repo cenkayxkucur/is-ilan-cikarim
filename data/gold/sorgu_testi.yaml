@@ -1,0 +1,80 @@
+# Bileşik sorgu test seti (Türkçe + İngilizce). Ayrıştırıcı yeniden yazılmadan ÖNCE yazıldı.
+# Anlam kuralları:
+#  - beceri_gruplari: VE ile bağlanan gruplar; grup içi VEYA. "A, B ve C" -> [[A],[B],[C]];
+#    "A, B veya C" -> [[A,B,C]]; "A ve B veya C" -> [[A],[B,C]] (VEYA daha sıkı bağlar).
+#  - sehirler / pozisyonlar: her zaman VEYA (bir ilan tek yerde / tek unvanda olur).
+#  - haric_*: olumsuzlanan ögeler ("hariç", "dışında", "olmayan", "except", "not", "without").
+#  - uzaktan: true (uzaktan istenir) / false (uzaktan istenmez) / alan yok (belirtilmemiş).
+#  - deneyim_min / deneyim_max: ilanın istediği deneyim için alt / üst sınır.
+#  - maas_min (+ maas_para): ilanın maaş üst değeri en az bu kadar olmalı.
+#  - ilan_dili: kullanıcı açıkça "İngilizce ilanlar" / "Turkish jobs" dediyse.
+# Yalnız yazılan alanlar kontrol edilir; yazılmayan alan "boş olmalı" demektir (beklenmeyen alan = hata).
+sorgular:
+  - q: "İstanbul'da en az 2 yıl Python isteyen ilanlar"
+    beklenen: {sehirler: [İstanbul], beceri_gruplari: [[Python]], deneyim_min: 2}
+  - q: "Ankara veya İzmir'de Excel ve SAP bilen muhasebe ilanları"
+    beklenen: {sehirler: [Ankara, İzmir], beceri_gruplari: [[Excel], [SAP]], pozisyonlar: [muhasebe]}
+  - q: "Python, Django ve PostgreSQL bilen backend developer ilanları"
+    beklenen: {beceri_gruplari: [[Python], [Django], [PostgreSQL]], pozisyonlar: [backend developer]}
+  - q: "Python, Java veya Go bilen yazılımcı ilanları"
+    beklenen: {beceri_gruplari: [[Python, Java, Go]], pozisyonlar: [yazılımcı]}
+  - q: "Python ve Django veya Flask bilen, en az 3 yıl deneyimli geliştirici"
+    beklenen: {beceri_gruplari: [[Python], [Django, Flask]], deneyim_min: 3, pozisyonlar: [geliştirici]}
+  - q: "C sınıfı ehliyet ve SRC isteyen şoför ilanları"
+    beklenen: {beceri_gruplari: [[C Sınıfı Ehliyet], [SRC Belgesi]], pozisyonlar: [şoför]}
+  - q: "İstanbul hariç, B sınıfı ehliyetli satış temsilcisi ilanları"
+    beklenen: {haric_sehirler: [İstanbul], beceri_gruplari: [[B Sınıfı Ehliyet]], pozisyonlar: [satış temsilcisi]}
+  - q: "uzaktan çalışılabilen, İngilizce bilen müşteri temsilcisi ilanları"
+    beklenen: {uzaktan: true, beceri_gruplari: [[İngilizce]], pozisyonlar: [müşteri temsilcisi]}
+  - q: "uzaktan olmayan, İzmir'de garson veya aşçı ilanları"
+    beklenen: {uzaktan: false, sehirler: [İzmir], pozisyonlar: [garson, aşçı]}
+  - q: "2 yıllık deneyimime uygun Ankara'daki ilanlar"
+    beklenen: {sehirler: [Ankara], deneyim_max: 2}
+  - q: "deneyim şartı olmayan depo veya lojistik ilanları"
+    beklenen: {deneyim_max: 0, pozisyonlar: [depo, lojistik]}
+  - q: "2 ile 5 yıl arası deneyim isteyen muhasebe ilanları"
+    beklenen: {deneyim_min: 2, deneyim_max: 5, pozisyonlar: [muhasebe]}
+  - q: "en fazla 1 yıl deneyim isteyen, maaşı 40.000 TL üzeri ilanlar"
+    beklenen: {deneyim_max: 1, maas_min: 40000, maas_para: TRY}
+  - q: "Kocaeli, Bursa ya da Sakarya'da CNC operatörü ilanları"
+    beklenen: {sehirler: [Kocaeli, Bursa, Sakarya], beceri_gruplari: [[CNC]], pozisyonlar: [cnc operatörü]}
+  - q: "MS Office ve İngilizce bilen sekreter ya da yönetici asistanı ilanları"
+    beklenen: {beceri_gruplari: [[MS Office], [İngilizce]], pozisyonlar: [sekreter, yönetici asistanı]}
+  - q: "Excel bilen ama SAP gerektirmeyen muhasebe ilanları"
+    beklenen: {beceri_gruplari: [[Excel]], haric_beceriler: [SAP], pozisyonlar: [muhasebe]}
+  - q: "İngilizce ilanlarda Python ve AWS isteyen uzaktan işler"
+    beklenen: {ilan_dili: en, uzaktan: true, beceri_gruplari: [[Python], [AWS]]}
+  - q: "Ankara ve İstanbul'da, Photoshop veya Illustrator bilen grafik tasarımcı ilanları, 30 bin TL üzeri"
+    beklenen: {sehirler: [Ankara, İstanbul], beceri_gruplari: [[Photoshop, Illustrator]], pozisyonlar: [grafik tasarımcı], maas_min: 30000, maas_para: TRY}
+  # ---- İngilizce
+  - q: "remote Python or Go backend jobs with at least 3 years of experience"
+    beklenen: {uzaktan: true, beceri_gruplari: [[Python, Go]], pozisyonlar: [backend], deneyim_min: 3}
+  - q: "data scientist roles in London or Berlin requiring Python and SQL"
+    beklenen: {sehirler: [London, Berlin], beceri_gruplari: [[Python], [SQL]], pozisyonlar: [data scientist]}
+  - q: "Kubernetes, Docker and Terraform devops engineer jobs, salary over $120k"
+    beklenen: {beceri_gruplari: [[Kubernetes], [Docker], [Terraform]], pozisyonlar: [devops engineer], maas_min: 120000, maas_para: USD}
+  - q: "frontend developer jobs requiring React or Vue, not remote, in Amsterdam"
+    beklenen: {beceri_gruplari: [[React, Vue.js]], pozisyonlar: [frontend developer], uzaktan: false, sehirler: [Amsterdam]}
+  - q: "jobs for someone with 2 years of experience in Munich, excluding sales"
+    beklenen: {deneyim_max: 2, sehirler: [Munich], haric_pozisyonlar: [sales]}
+  - q: "entry level marketing or content writer jobs, English and German required"
+    beklenen: {deneyim_max: 0, pozisyonlar: [marketing, content writer], beceri_gruplari: [[İngilizce], [Almanca]]}
+  - q: "senior Java developer between 5 and 8 years experience in Zurich, salary at least €100,000"
+    beklenen: {pozisyonlar: [senior java developer], beceri_gruplari: [[Java]], deneyim_min: 5, deneyim_max: 8, sehirler: [Zurich], maas_min: 100000, maas_para: EUR}
+  - q: "Turkish jobs in Istanbul for accounting with Logo or Mikro"
+    beklenen: {ilan_dili: tr, sehirler: [İstanbul], pozisyonlar: [accounting], beceri_gruplari: [[Logo, Mikro]]}
+  # ---- karışık / uzun
+  - q: "İstanbul, Ankara veya uzaktan; Python ve (FastAPI veya Django) bilen, en az 2 en fazla 6 yıl deneyim isteyen, 60.000 TL üzeri maaşlı yazılım mühendisi ya da backend geliştirici ilanları"
+    beklenen: {sehirler: [İstanbul, Ankara], uzaktan: true, beceri_gruplari: [[Python], [FastAPI, Django]], deneyim_min: 2, deneyim_max: 6, maas_min: 60000, maas_para: TRY, pozisyonlar: [yazılım mühendisi, backend geliştirici]}
+  - q: "remote or Berlin, Python and SQL and (Airflow or dbt), data engineer, 3+ years, no more than 7 years"
+    beklenen: {uzaktan: true, sehirler: [Berlin], beceri_gruplari: [[Python], [SQL], [Airflow, dbt]], pozisyonlar: [data engineer], deneyim_min: 3, deneyim_max: 7}
+  # ---- ajan testinden sonra eklendi (maaşı belirtilen koşulu)
+  - q: "Uzaktan olmayan, garson veya aşçı ilanlarından maaşı yazanlar hangileri?"
+    beklenen: {uzaktan: false, pozisyonlar: [garson, aşçı], maas_var: true}
+  - q: "remote data analyst jobs with a listed salary"
+    beklenen: {uzaktan: true, pozisyonlar: [data analyst], maas_var: true}
+  # ---- arayüz testinde bulundu (virgülsüz olumsuzluk + tek baş sözcüklü pozisyon)
+  - q: "C sınıfı ehliyet ve SRC isteyen, İstanbul hariç şoför ilanları"
+    beklenen: {haric_sehirler: [İstanbul], beceri_gruplari: [[C Sınıfı Ehliyet], [SRC Belgesi]], pozisyonlar: [şoför]}
+  - q: "Ankara dışında depo elemanı ilanları"
+    beklenen: {haric_sehirler: [Ankara], pozisyonlar: [depo elemanı]}

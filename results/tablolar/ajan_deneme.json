@@ -1,0 +1,175 @@
+[
+ {
+  "soru": "İstanbul'da Excel bilen muhasebe ilanları hangileri?",
+  "beklenen": "ilan_ara",
+  "araclar": [
+   {
+    "ad": "ilan_ara",
+    "arguman": {
+     "sehirler": [
+      "İstanbul"
+     ],
+     "beceriler": [
+      "Excel"
+     ],
+     "pozisyon": "muhasebe"
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 3,
+  "uydurma": [],
+  "sure_sn": 25.1,
+  "yanit": "İstanbul'da Excel bilen muhasebe ilanları için 3 ilan bulundu:\n\n[isbul_102400] Ön Muhasebe — HORIZON IC VE DIS TIC LOJISTIK SAN · İstanbul · deneyim · maaş · Excel, MS Office, Ön Muhasebe  \n[isbul_101039] Muhasebe Uzmanı — BI QEM KİMYA A.Ş. · Tekirdağ, İstanbul · deneyim · maaş · Dış Ticaret, Excel, Genel Muhasebe, Logo, MS Office, e-Fatura  \n[isbul_101150] Ön Muhasebeci — İNFUSE SPOR EKİPMANLARI SAN VE TİC TLD ŞTİ · İstanbul · deneyim · maaş · E-ticaret, Excel, Genel Muhasebe, MS Office, e-Fatura, Ön Muhasebe"
+ },
+ {
+  "soru": "Ankara'daki ilanlarda en çok hangi beceriler isteniyor?",
+  "beklenen": "istatistik",
+  "araclar": [
+   {
+    "ad": "istatistik",
+    "arguman": {
+     "alan": "beceri",
+     "sehirler": [
+      "Ankara"
+     ]
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 0,
+  "uydurma": [],
+  "sure_sn": 6.1,
+  "yanit": "Ankara'da toplam 20 ilan bulunuyor ve en çok istenen beceriler şunlardır:  \n- Excel (4 ilan)  \n- MS Office (4 ilan)  \n- Teknik Resim (4 ilan)  \n- İSG (4 ilan)  \n- CNC (3 ilan)  \n\nBu beceriler, ilanlarda en sık geçenlerdir."
+ },
+ {
+  "soru": "SRC belgesi isteyen şoför ilanlarının maaşlarını karşılaştır.",
+  "beklenen": "ilan_ara",
+  "araclar": [
+   {
+    "ad": "ilan_ara",
+    "arguman": {
+     "beceriler": [
+      "SRC"
+     ],
+     "pozisyon": "şoför",
+     "dil": "tr"
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 7,
+  "uydurma": [],
+  "sure_sn": 29.0,
+  "yanit": "7 ilan bulundu. Maaş bilgisi sadece bir ilan için mevcut:\n\n- [isbul_102146] Tanker Şoförü — INDEXSA TEKSTIL SAN. TİC.LTD.ŞTİ. · Adana, Mersin · deneyim: 3 yıl · maaş: 42.000-42.000 TRY · öne çıkan beceriler: C Sınıfı Ehliyet, Psikoteknik, SRC Belgesi, İSG  \n- [isbul_102129] Personel Taşıma Şoförü — INDEXSA TEKSTIL SAN. TİC.LTD.ŞTİ. · İstanbul · deneyim: 2 yıl · maaş: boş · öne çıkan beceriler: D Sınıfı Ehliyet, Psikoteknik, SRC Belgesi  \n- [isbul_102136] Kamyon Şoförü — INDEXSA TEKSTIL SAN. TİC.LTD.ŞTİ. · boş · deneyim: 2 yıl · maaş: boş · öne çıkan beceriler: C Sınıfı Ehliyet, Psikoteknik, SRC Belgesi  \n- [isbul_102169] Sevkiyat Şoförü — FABA DEMIRCILER ÇELIK KONSTRÜKSYON IMALAT MONT.LTD.ŞTİ. · Ankara · deneyim: 2 yıl · maaş: boş · öne çıkan beceriler: C Sınıfı Ehliyet, Forklift, Psikoteknik, SRC Belgesi, İSG  \n- [isbul_100782] Antalya-Toplayıcı Şoför — Kolza Biodizel Yakıt Ve Petrol Ürünleri A.Ş · Antalya, İstanbul · deneyim: boş · maaş: boş · öne çıkan beceriler: E Sınıfı Ehliyet, Psikoteknik, SRC Belgesi, İSG  \n- [isbul_101231] Pegasus Projesine Şoför İhtiyacı — Efa Tur · İstanbul · deneyim: boş · maaş: boş · öne çıkan beceriler: Psikoteknik, SRC Belgesi, ibb kartı  \n- [isbul_102196] Şoför — TABA  AYAKKABI PAZ.SAN.VE TİC.LTD.ŞTİ. · Kocaeli · deneyim: boş · maaş: boş · öne çıkan beceriler: C Sınıfı Ehliyet, Psikoteknik, SRC Belgesi"
+ },
+ {
+  "soru": "Remote jobs that require Python and at least 3 years of experience?",
+  "beklenen": "ilan_ara",
+  "araclar": [
+   {
+    "ad": "ilan_ara",
+    "arguman": {
+     "beceriler": [
+      "Python"
+     ],
+     "deneyim_yil": 3,
+     "deneyim_modu": "en_az_isteyen",
+     "sehirler": [
+      "UZAKTAN"
+     ]
+    }
+   },
+   {
+    "ad": "ilan_ara",
+    "arguman": {
+     "beceriler": [
+      "Python"
+     ],
+     "deneyim_yil": 3,
+     "deneyim_modu": "bana_uygun",
+     "sehirler": [
+      "UZAKTAN"
+     ]
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 1,
+  "uydurma": [],
+  "sure_sn": 9.4,
+  "yanit": "1 ilan bulundu.\n\n[arbeitnow_421894] Cloud QA Engineer — Clickhouse · UZAKTAN · deneyim · maaş · öne çıkan beceriler: AWS, Azure, GCP, Go, Kubernetes, LLM, Python, Test Automation, Yapay Zeka, data plane end-to-end test suite, İngilizce"
+ },
+ {
+  "soru": "2 yıllık deneyimi olan biri için uygun, maaşı yazan ilanlar var mı?",
+  "beklenen": "ilan_ara",
+  "araclar": [
+   {
+    "ad": "ilan_ara",
+    "arguman": {
+     "deneyim_modu": "bana_uygun",
+     "deneyim_yil": 2
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 9,
+  "uydurma": [],
+  "sure_sn": 36.2,
+  "yanit": "2 yıllık deneyim isteyen ilanlar için 10 ilan bulundu:\n\n- [arbeitnow_330912] QA Automation Engineer (Backend) — Ideasoft · New York · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler: CI/CD, Docker, Git, Java, Jira, Test Automation, Yapay Zeka, pytest, strong programming skills, technical excellence, testng, İngilizce  \n- [arbeitnow_348821] Test Engineer — Payter B.V. · Delft, Eindhoven · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler: Go, payment terminals, payters portal, portal  \n- [isbul_101094] Depo Sevkiyat Elemanı — YILDAR KOZMETİK GIDA ÜRÜNLERİ İNŞ. VE ELK. HİZ. PAZ. TİC. LTD. ŞTİ. · şehir: belirtilmemiş · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler: b ehliyeti  \n- [isbul_101188] Barista — Efe Invesment ve İnşaat Sanayi Tic. A.Ş · şehir: belirtilmemiş · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler:  \n- [isbul_101943] Hu Dijital Reklamcılık Bayan Pazarlama Personel Alımı — ERKAN KARAARSLAN - HU DİJİTAL · İstanbul · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler:  \n- [isbul_102126] Dağıtım Şoförü — INDEXSA TEKSTIL SAN. TİC.LTD.ŞTİ. · şehir: belirtilmemiş · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler: B Sınıfı Ehliyet  \n- [isbul_102129] Personel Taşıma Şoförü — INDEXSA TEKSTIL SAN. TİC.LTD.ŞTİ. · İstanbul · deneyim: 2 yıl · maaş: belirtilmemiş · öne çıkan beceriler: D Sınıfı Ehliyet, Psikoteknik, SRC Belgesi  \n- [isbul_102134] Gazaltı Kaynakçı — INDEXSA TEKSTIL SAN. TİC.LTD.ŞTİ. · Ankara · deneyim: 2 yıl · maaş: 65.000-65.000 TRY · öne çıkan beceriler: Kaynak, Teknik Resim, geçerli kaynakçı belgesi, İSG  \n- [isbul_102136] Kamyon Şoförü — INDEXSA TEKSTIL"
+ },
+ {
+  "soru": "isbul_101220 numaralı ilanda ne isteniyor?",
+  "beklenen": "ilan_detay",
+  "araclar": [
+   {
+    "ad": "ilan_detay",
+    "arguman": {
+     "ilan_id": "isbul_101220"
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 1,
+  "uydurma": [],
+  "sure_sn": 6.1,
+  "yanit": "[isbul_101220] Muhasebe Elemanı — SABUNCU TEMİZLİK MALZ.ÜRETİM AŞ · Tekirdağ · deneyim bilgisi yok · 44.500 TL · öne çıkan beceriler: Logo, Mikro"
+ },
+ {
+  "soru": "Which cities have the most English job ads?",
+  "beklenen": "istatistik",
+  "araclar": [
+   {
+    "ad": "istatistik",
+    "arguman": {
+     "alan": "sehir",
+     "dil": "en"
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 0,
+  "uydurma": [],
+  "sure_sn": 7.3,
+  "yanit": "In English job ads, the cities with the most listings are:\n\n- UZAKTAN: 12 listings  \n- New York: 10 listings  \n- London: 9 listings  \n- Zurich: 6 listings  \n- Los Angeles: 5 listings  \n- San Francisco: 5 listings  \n- Amsterdam: 4 listings  \n- Berlin: 4 listings  \n- Lausanne: 3 listings  \n- Boston: 2 listings  \n- Delft: 2 listings  \n- Munich: 2 listings"
+ },
+ {
+  "soru": "Konya'da çalışabileceğim ilanlar ve şartları neler?",
+  "beklenen": "ilan_ara",
+  "araclar": [
+   {
+    "ad": "ilan_ara",
+    "arguman": {
+     "sehirler": [
+      "Konya"
+     ]
+    }
+   }
+  ],
+  "ilk_arac_dogru": true,
+  "kaynak_sayisi": 2,
+  "uydurma": [],
+  "sure_sn": 7.7,
+  "yanit": "Konya'da çalışabileceğiniz ilan sayısı 2'dir.\n\n[isbul_100603] Genç Çırak Adayları — şirket · Konya · deneyim · maaş · öne çıkan beceriler  \n[isbul_101081] Raf Montaj Elemanı — şirket · Konya · deneyim · 35.000-35.000 TRY · öne çıkan beceriler: C, Psikoteknik, SRC Belgesi"
+ }
+]
